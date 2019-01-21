@@ -1,6 +1,6 @@
 Click the following link to invite **shinpuru Canary** to your discord.
 
-<a href="https://zekro.de/soon"><img src="https://img.shields.io/badge/%20-INVITE-0288D1.svg?style=for-the-badge&logo=discord" /></a>
+<a href="https://zekro.de/soon"><img src="https://img.shields.io/badge/%20-INVITE-0288D1.svg?style=for-the-badge&logo=discord" width="130" /></a>
 
 # Guild Configuration
 
