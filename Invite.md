@@ -1,4 +1,4 @@
-Click the following link to invite **shinpuru Canary** to your discord.
+Here you can choose between the stable or canary version of shinpuru:
 
 <a href="https://discordapp.com/api/oauth2/authorize?client_id=524847123875889153&scope=bot&permissions=2080894065"><img src="https://img.shields.io/badge/%20-INVITE%20STABLE-0288D1.svg?style=for-the-badge&logo=discord" height="30" /></a>
 
