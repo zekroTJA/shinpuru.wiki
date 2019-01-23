@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 22 Jan 2019 16:22:37 CET
+> Auto generated command manual | Sun, 20 Jan 2019 16:22:05 CET
 
 # Command List
 
@@ -11,7 +11,6 @@
 - [user](#user)
 - [id](#id)
 - [bug](#bug)
-- [stats](#stats)
 - [test](#test)
 
 ## GENERAL
@@ -67,7 +66,7 @@
 	title  
 ```  
 **Colors:**  
-red, pink, cyan, orange, black, violet, blue, green, yellow, white
+green, yellow, orange, white, black, red, cyan, blue, pink, violet
 
 ### quote
 
@@ -136,19 +135,6 @@ red, pink, cyan, orange, black, violet, blue, green, yellow, white
 
 **Usage**  
 `bug`
-
-### stats
-
-> dispaly some stats like uptime or guilds/user count
-
-| | |
-|---|---|
-| Permission | 0 |
-| Group | ETC |
-| Aliases | uptime, numbers |
-
-**Usage**  
-`stats`
 
 ### test
 
