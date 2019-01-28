@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 25 Jan 2019 15:23:32 UTC
+> Auto generated command manual | Mon, 28 Jan 2019 13:55:07 UTC
 
 # Command List
 
@@ -6,6 +6,7 @@
 - [say](#say)
 - [quote](#quote)
 - [vote](#vote)
+- [twitch](#twitch)
 
 ## ETC
 - [user](#user)
@@ -67,7 +68,7 @@
 	title  
 ```  
 **Colors:**  
-cyan, white, black, green, yellow, orange, red, pink, violet, blue
+violet, black, white, red, pink, blue, cyan, green, yellow, orange
 
 ### quote
 
@@ -95,6 +96,21 @@ cyan, white, black, green, yellow, orange, red, pink, violet, blue
 **Usage**  
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
+
+### twitch
+
+> Get notifications in channels when someone goes live on twitch
+
+| | |
+|---|---|
+| Permission | 5 |
+| Group | CHAT |
+| Aliases | tn, twitchnotify |
+
+**Usage**  
+`twitch` - list all currently monitored twitch channels  
+`twitch <twitchUsername>` - get notified in the current channel when the streamer goes online  
+`twitch remove <twitchUsername>` - remove monitor
 
 ## ETC
 
