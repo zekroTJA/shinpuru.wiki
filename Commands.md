@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 28 Jan 2019 14:31:04 UTC
+> Auto generated command manual | Mon, 28 Jan 2019 15:26:06 UTC
 
 # Command List
 
@@ -68,7 +68,7 @@
 	title  
 ```  
 **Colors:**  
-yellow, white, red, pink, violet, blue, cyan, green, orange, black
+yellow, black, pink, violet, blue, orange, white, red, cyan, green
 
 ### quote
 
