@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 29 Jan 2019 12:46:57 UTC
+> Auto generated command manual | Tue, 29 Jan 2019 15:36:17 UTC
 
 # Command List
 
@@ -7,6 +7,7 @@
 - [quote](#quote)
 - [vote](#vote)
 - [twitch](#twitch)
+- [ghost](#ghost)
 
 ## ETC
 - [user](#user)
@@ -68,7 +69,7 @@
 	title  
 ```  
 **Colors:**  
-violet, cyan, green, orange, white, black, red, pink, blue, yellow
+red, pink, violet, yellow, black, blue, cyan, green, orange, white
 
 ### quote
 
@@ -111,6 +112,33 @@ violet, cyan, green, orange, white, black, red, pink, blue, yellow
 `twitch` - list all currently monitored twitch channels  
 `twitch <twitchUsername>` - get notified in the current channel when the streamer goes online  
 `twitch remove <twitchUsername>` - remove monitor
+
+### ghost
+
+> Send a message when someone ghost pinged a member
+
+| | |
+|---|---|
+| Permission | 3 |
+| Group | CHAT |
+| Aliases | gp, ghostping, gping |
+
+**Usage**  
+`ghost` - display current ghost ping settings  
+`ghost set (<msgPattern>)` - Set a ghost ping message pattern. If no 2nd argument is provided, the default pattern will be used.  
+`ghost reset` - reset message and disable ghost ping warnings  
+  
+Usable variables in message pattern:  
+- `{pinger}` - mention of the user sent the ghost ping  
+- `{pinged}` - mention of the user got ghost pinged  
+- `{msg}` - the content of the message which ghost pinged  
+  
+Default message pattern:  
+```  
+{pinger} ghost pinged {pinged} with message:  
+  
+{msg}  
+```
 
 ## ETC
 
