@@ -43,7 +43,7 @@ src
             └───util
 ```
 
-# Compiling
+### Compiling
 
 First of all, set your gopath to the current root directory *(where the `src` folder is)*:
 ```
