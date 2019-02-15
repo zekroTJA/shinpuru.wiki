@@ -1,5 +1,6 @@
 # Requirements
 - [git](https://git-scm.com/downloads)
+- [dep](https://github.com/golang/dep)
 - [go compiler toolchain](https://golang.org/doc/install)
 - gcc *(if you are using Windows, you can use the [TDM-GCC toolcahin](https://sourceforge.net/projects/tdm-gcc))*
 
@@ -14,7 +15,15 @@ You can download the lastest soucres from master branch as zip archive [**here**
 git clone https://github.com/zekroTJA/shinpuru.git
 ```
 
-Now, create the following directory tree and mov the repository into this directory.
+Now, you can compile the binaries by using the Makefile:
+```
+$ make
+```
+*If you want to use this on windows, you should do this in gitbash.*
+
+Else, follow the steps below:
+
+Create the following directory tree and move the repository into this directory.
 ```
 src/github.com/zekroTJA/shinpuru
 ```
