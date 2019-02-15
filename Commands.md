@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 13 Feb 2019 12:22:27 UTC
+> Auto generated command manual | Fri, 15 Feb 2019 13:04:03 UTC
 
 # Command List
 
@@ -69,7 +69,7 @@
 	title  
 ```  
 **Colors:**  
-red, violet, green, orange, white, black, pink, blue, cyan, yellow
+cyan, red, pink, violet, blue, green, yellow, orange, white, black
 
 ### quote
 
@@ -183,7 +183,7 @@ Default message pattern:
 
 ### stats
 
-> dispaly some stats like uptime or guilds/user count
+> display some stats like uptime or guilds/user count
 
 | | |
 |---|---|
@@ -211,7 +211,7 @@ Default message pattern:
 
 ### help
 
-> dispaly list of command or get help for a specific command
+> display list of command or get help for a specific command
 
 | | |
 |---|---|
