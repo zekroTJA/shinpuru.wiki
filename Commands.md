@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 20 Feb 2019 10:05:39 UTC
+> Auto generated command manual | Wed, 20 Feb 2019 12:28:11 UTC
 
 # Command List
 
@@ -69,7 +69,7 @@
 	title  
 ```  
 **Colors:**  
-red, cyan, yellow, orange, white, black, pink, violet, blue, green
+orange, white, pink, blue, green, yellow, red, violet, cyan, black
 
 ### quote
 
@@ -381,7 +381,9 @@ Default message pattern:
 | Aliases | rep, warn |
 
 **Usage**  
+`report <userResolvable>` - list all reports of a user  
 `report <userResolvable> [<type>] <reason>` - report a user *(if type is empty, its defaultly 0 = warn)*  
+`report revoke <caseID> <reason>` - revoke a report  
   
 **TYPES:**  
 `0` - KICK  
