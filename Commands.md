@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 21 Feb 2019 09:24:37 UTC
+> Auto generated command manual | Thu, 21 Feb 2019 09:31:54 UTC
 
 # Command List
 
@@ -69,7 +69,7 @@
 	title  
 ```  
 **Colors:**  
-pink, violet, green, yellow, orange, black, red, blue, cyan, white
+blue, cyan, white, black, red, pink, violet, green, yellow, orange
 
 ### quote
 
@@ -129,8 +129,10 @@ pink, violet, green, yellow, orange, black, red, blue, cyan, white
 `ghost reset` - reset message and disable ghost ping warnings  
   
 Usable variables in message pattern:  
-- `{pinger}` - mention of the user sent the ghost ping  
-- `{pinged}` - mention of the user got ghost pinged  
+- `{@pinger}` - mention of the user sent the ghost ping  
+- `{pinger}` - username#discriminator of the user sent the ghost ping  
+- `{@pinged}` - mention of the user got ghost pinged  
+- `{pinged}` - username#discriminator of the user got ghost pinged  
 - `{msg}` - the content of the message which ghost pinged  
   
 Default message pattern:  
