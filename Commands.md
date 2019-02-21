@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 21 Feb 2019 11:50:00 UTC
+> Auto generated command manual | Thu, 21 Feb 2019 15:55:16 UTC
 
 # Command List
 
@@ -8,6 +8,7 @@
 - [vote](#vote)
 - [twitch](#twitch)
 - [ghost](#ghost)
+- [exec](#exec)
 
 ## ETC
 - [user](#user)
@@ -69,7 +70,7 @@
 	title  
 ```  
 **Colors:**  
-pink, blue, cyan, green, black, red, yellow, orange, white, violet
+red, cyan, yellow, black, pink, violet, blue, green, orange, white
 
 ### quote
 
@@ -141,6 +142,21 @@ Default message pattern:
   
 {msg}  
 ```
+
+### exec
+
+> setup code execution of code embeds
+
+| | |
+|---|---|
+| Permission | 5 |
+| Group | CHAT |
+| Aliases | ex, execute, jdoodle |
+
+**Usage**  
+`exec setup` - enter jdoodle setup  
+`exec reset` - disable and delete token from database  
+
 
 ## ETC
 
