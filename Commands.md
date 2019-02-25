@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 25 Feb 2019 07:41:11 UTC
+> Auto generated command manual | Mon, 25 Feb 2019 12:43:33 UTC
 
 # Command List
 
@@ -24,6 +24,9 @@
 
 ## GLOBAL ADMIN
 - [game](#game)
+
+## GUILD ADMIN
+- [backup](#backup)
 
 ## GUILD CONFIG
 - [prefix](#prefix)
@@ -70,7 +73,7 @@
 	title  
 ```  
 **Colors:**  
-blue, cyan, green, orange, black, red, pink, violet, yellow, white
+violet, blue, yellow, orange, white, black, pink, cyan, green, red
 
 ### quote
 
@@ -283,6 +286,23 @@ Default message pattern:
 **Usage**  
 `game msg <displayMessage>` - set the presence game text  
 `game status <online|dnd|idle>` - set the status
+
+## GUILD ADMIN
+
+### backup
+
+> enable, disable and manage guild backups
+
+| | |
+|---|---|
+| Permission | 9 |
+| Group | GUILD ADMIN |
+| Aliases | bckp, guildbackup |
+
+**Usage**  
+`backup <enable|disable>` - enable or disable backups for your guild  
+`backup (list)` - list all saved backups  
+`backup restore <id>` - restore a backup
 
 ## GUILD CONFIG
 
