@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 25 Feb 2019 15:16:11 UTC
+> Auto generated command manual | Tue, 26 Feb 2019 08:46:01 UTC
 
 # Command List
 
@@ -73,7 +73,7 @@
 	title  
 ```  
 **Colors:**  
-blue, cyan, yellow, white, red, violet, orange, black, pink, green
+red, pink, violet, green, white, blue, cyan, yellow, orange, black
 
 ### quote
 
@@ -297,7 +297,7 @@ Default message pattern:
 |---|---|
 | Permission | 9 |
 | Group | GUILD ADMIN |
-| Aliases | bckp, guildbackup |
+| Aliases | backups, bckp, guildbackup |
 
 **Usage**  
 `backup <enable|disable>` - enable or disable backups for your guild  
