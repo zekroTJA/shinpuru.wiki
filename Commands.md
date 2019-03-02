@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 02 Mar 2019 15:53:03 UTC
+> Auto generated command manual | Sat, 02 Mar 2019 17:05:24 UTC
 
 # Command List
 
@@ -43,6 +43,7 @@
 - [ban](#ban)
 - [mute](#mute)
 - [notify](#notify)
+- [inv](#inv)
 
 # Command Details
 
@@ -73,7 +74,7 @@
 	title  
 ```  
 **Colors:**  
-blue, cyan, green, yellow, white, violet, pink, orange, black, red
+violet, cyan, orange, yellow, white, black, red, pink, blue, green
 
 ### quote
 
@@ -485,4 +486,17 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 **Usage**  
 `notify setup (<roleName>)` - creates the notify role and registers it for this command  
 `notify` - get or remove the role
+
+### inv
+
+> manage Discord invite blocking in chat
+
+| | |
+|---|---|
+| Permission | 6 |
+| Group | MODERATION |
+| Aliases | invblock |
+
+**Usage**  
+`inv <enable|disable>`
 
