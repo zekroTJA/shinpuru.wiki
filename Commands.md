@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 02 Mar 2019 17:05:24 UTC
+> Auto generated command manual | Sun, 03 Mar 2019 11:27:02 UTC
 
 # Command List
 
@@ -74,7 +74,7 @@
 	title  
 ```  
 **Colors:**  
-violet, cyan, orange, yellow, white, black, red, pink, blue, green
+yellow, white, red, pink, blue, orange, black, violet, cyan, green
 
 ### quote
 
@@ -498,5 +498,6 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Aliases | invblock |
 
 **Usage**  
-`inv <enable|disable>`
+`inv enable <permLvL>` - enable invite link blocking for members with permission level below passed level  
+`inv disable` - disable link blocking
 
