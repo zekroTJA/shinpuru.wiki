@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 18 Apr 2019 16:32:41 UTC
+> Auto generated command manual | Fri, 19 Apr 2019 10:43:56 UTC
 
 # Command List
 
@@ -74,7 +74,7 @@
 	title  
 ```  
 **Colors:**  
-pink, blue, cyan, green, orange, black, red, violet, yellow, white
+yellow, orange, black, blue, green, violet, cyan, white, red, pink
 
 ### quote
 
@@ -347,7 +347,8 @@ Default message pattern:
 
 **Usage**  
 `autorole` - display currently set autorole  
-`autorole <roleResolvable>` - set an auto role for the current guild
+`autorole <roleResolvable>` - set an auto role for the current guild  
+`autorole reset` - disable autorole
 
 ### modlog
 
