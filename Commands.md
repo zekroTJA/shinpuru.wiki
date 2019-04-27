@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 27 Apr 2019 14:27:25 UTC
+> Auto generated command manual | Sat, 27 Apr 2019 17:22:38 UTC
 
 # Command List
 
@@ -74,7 +74,7 @@
 	title  
 ```  
 **Colors:**  
-pink, blue, cyan, orange, white, red, violet, green, yellow, black
+black, violet, blue, yellow, orange, white, red, pink, cyan, green
 
 ### quote
 
@@ -470,9 +470,10 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Aliases | m, silence |
 
 **Usage**  
-`mute setup` - creates mute role and sets this role in every channel as muted  
+`mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
 `mute <userResolvable>` - mute/unmute a user  
-`mute list` - display muted users on this guild
+`mute list` - display muted users on this guild  
+`mute` - display currently set mute role
 
 ### notify
 
