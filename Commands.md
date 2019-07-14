@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 13 Jul 2019 18:43:27 UTC
+> Auto generated command manual | Sun, 14 Jul 2019 10:10:51 UTC
 
 # Command List
 
@@ -74,7 +74,7 @@
 	title  
 ```  
 **Colors:**  
-blue, cyan, green, black, red, pink, violet, yellow, orange, white
+black, red, pink, violet, blue, cyan, green, yellow, orange, white
 
 ### quote
 
@@ -102,6 +102,7 @@ blue, cyan, green, black, red, pink, violet, yellow, orange, white
 **Usage**  
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
 `vote list` - display currentltly running votes  
+`vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
 
 ### twitch
