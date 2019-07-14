@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 14 Jul 2019 12:11:06 UTC
+> Auto generated command manual | Sat, 16 Feb 2019 10:54:15 CET
 
 # Command List
 
@@ -8,7 +8,6 @@
 - [vote](#vote)
 - [twitch](#twitch)
 - [ghost](#ghost)
-- [exec](#exec)
 
 ## ETC
 - [user](#user)
@@ -25,9 +24,6 @@
 ## GLOBAL ADMIN
 - [game](#game)
 
-## GUILD ADMIN
-- [backup](#backup)
-
 ## GUILD CONFIG
 - [prefix](#prefix)
 - [perms](#perms)
@@ -43,7 +39,6 @@
 - [ban](#ban)
 - [mute](#mute)
 - [notify](#notify)
-- [inv](#inv)
 
 # Command Details
 
@@ -74,7 +69,7 @@
 	title  
 ```  
 **Colors:**  
-cyan, white, blue, pink, violet, green, yellow, orange, black, red
+pink, green, yellow, white, black, red, blue, cyan, orange, violet
 
 ### quote
 
@@ -101,8 +96,6 @@ cyan, white, blue, pink, violet, green, yellow, orange, black, red
 
 **Usage**  
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
-`vote list` - display currentltly running votes  
-`vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
 
 ### twitch
@@ -136,10 +129,8 @@ cyan, white, blue, pink, violet, green, yellow, orange, black, red
 `ghost reset` - reset message and disable ghost ping warnings  
   
 Usable variables in message pattern:  
-- `{@pinger}` - mention of the user sent the ghost ping  
-- `{pinger}` - username#discriminator of the user sent the ghost ping  
-- `{@pinged}` - mention of the user got ghost pinged  
-- `{pinged}` - username#discriminator of the user got ghost pinged  
+- `{pinger}` - mention of the user sent the ghost ping  
+- `{pinged}` - mention of the user got ghost pinged  
 - `{msg}` - the content of the message which ghost pinged  
   
 Default message pattern:  
@@ -148,21 +139,6 @@ Default message pattern:
   
 {msg}  
 ```
-
-### exec
-
-> setup code execution of code embeds
-
-| | |
-|---|---|
-| Permission | 5 |
-| Group | CHAT |
-| Aliases | ex, execute, jdoodle |
-
-**Usage**  
-`exec setup` - enter jdoodle setup  
-`exec reset` - disable and delete token from database  
-
 
 ## ETC
 
@@ -290,23 +266,6 @@ Default message pattern:
 `game msg <displayMessage>` - set the presence game text  
 `game status <online|dnd|idle>` - set the status
 
-## GUILD ADMIN
-
-### backup
-
-> enable, disable and manage guild backups
-
-| | |
-|---|---|
-| Permission | 9 |
-| Group | GUILD ADMIN |
-| Aliases | backups, bckp, guildbackup |
-
-**Usage**  
-`backup <enable|disable>` - enable or disable backups for your guild  
-`backup (list)` - list all saved backups  
-`backup restore <id>` - restore a backup
-
 ## GUILD CONFIG
 
 ### prefix
@@ -349,8 +308,7 @@ Default message pattern:
 
 **Usage**  
 `autorole` - display currently set autorole  
-`autorole <roleResolvable>` - set an auto role for the current guild  
-`autorole reset` - disable autorole
+`autorole <roleResolvable>` - set an auto role for the current guild
 
 ### modlog
 
@@ -423,9 +381,7 @@ Default message pattern:
 | Aliases | rep, warn |
 
 **Usage**  
-`report <userResolvable>` - list all reports of a user  
 `report <userResolvable> [<type>] <reason>` - report a user *(if type is empty, its defaultly 0 = warn)*  
-`report revoke <caseID> <reason>` - revoke a report  
   
 **TYPES:**  
 `0` - KICK  
@@ -472,10 +428,9 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Aliases | m, silence |
 
 **Usage**  
-`mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
+`mute setup` - creates mute role and sets this role in every channel as muted  
 `mute <userResolvable>` - mute/unmute a user  
-`mute list` - display muted users on this guild  
-`mute` - display currently set mute role
+`mute list` - display muted users on this guild
 
 ### notify
 
@@ -490,18 +445,4 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 **Usage**  
 `notify setup (<roleName>)` - creates the notify role and registers it for this command  
 `notify` - get or remove the role
-
-### inv
-
-> manage Discord invite blocking in chat
-
-| | |
-|---|---|
-| Permission | 6 |
-| Group | MODERATION |
-| Aliases | invblock |
-
-**Usage**  
-`inv enable <permLvL>` - enable invite link blocking for members with permission level below passed level  
-`inv disable` - disable link blocking
 
