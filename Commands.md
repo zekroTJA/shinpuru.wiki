@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 15 Jul 2019 09:56:45 UTC
+> Auto generated command manual | Mon, 15 Jul 2019 14:01:28 UTC
 
 # Command List
 
@@ -35,6 +35,8 @@
 - [autorole](#autorole)
 - [modlog](#modlog)
 - [voicelog](#voicelog)
+- [joinmsg](#joinmsg)
+- [leavemsg](#leavemsg)
 
 ## MODERATION
 - [clear](#clear)
@@ -75,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-yellow, orange, white, black, red, green, blue, cyan, pink, violet
+pink, blue, yellow, black, red, violet, cyan, green, orange, white
 
 ### quote
 
@@ -400,6 +402,38 @@ Default message pattern:
 `voicelog` - set this channel as voicelog channel  
 `voicelog <chanResolvable>` - set any text channel as voicelog channel  
 `voicelog reset` - reset voice log channel
+
+### joinmsg
+
+> Set a message which will be sent into the defined channel when a member joins.
+
+| | |
+|---|---|
+| Permission | 4 |
+| Group | GUILD CONFIG |
+| Aliases | joinmessage |
+
+**Usage**  
+`joinmsg msg <message>` - Set the message of the join message.`joinmsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`joinmsg reset` - Reset and disable join messages.  
+  
+`[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
+
+### leavemsg
+
+> Set a message which will be sent into the defined channel when a member leaves.
+
+| | |
+|---|---|
+| Permission | 4 |
+| Group | GUILD CONFIG |
+| Aliases | leavemessage |
+
+**Usage**  
+`leavemsg msg <message>` - Set the message of the leave message.`leavemsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`leavemsg reset` - Reset and disable leave messages.  
+  
+`[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
 
 ## MODERATION
 
