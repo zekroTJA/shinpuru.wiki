@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 15 Jul 2019 19:36:57 UTC
+> Auto generated command manual | Mon, 15 Jul 2019 19:38:06 UTC
 
 # Command List
 
@@ -9,6 +9,7 @@
 - [twitch](#twitch)
 - [ghost](#ghost)
 - [exec](#exec)
+- [tag](#tag)
 
 ## ETC
 - [user](#user)
@@ -34,6 +35,8 @@
 - [autorole](#autorole)
 - [modlog](#modlog)
 - [voicelog](#voicelog)
+- [joinmsg](#joinmsg)
+- [leavemsg](#leavemsg)
 
 ## MODERATION
 - [clear](#clear)
@@ -74,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-white, blue, cyan, green, yellow, orange, red, pink, violet, black
+pink, blue, green, orange, black, red, violet, cyan, yellow, white
 
 ### quote
 
@@ -102,6 +105,7 @@ white, blue, cyan, green, yellow, orange, red, pink, violet, black
 **Usage**  
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
 `vote list` - display currentltly running votes  
+`vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
 
 ### twitch
@@ -162,6 +166,24 @@ Default message pattern:
 `exec setup` - enter jdoodle setup  
 `exec reset` - disable and delete token from database  
 
+
+### tag
+
+> set texts as tags which can be fastly re-posted later
+
+| | |
+|---|---|
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | t, note |
+
+**Usage**  
+`tag` - Display all created tags on the current guild  
+`tag create <identifier> <content>` - Create a tag  
+`tag edit <identifier|ID> <content>` - Edit a tag  
+`tag delete <identifier|ID>` - Delete a tag  
+`tag raw <identifier|ID>` - Display tags content as raw markdown  
+`tag <identifier|ID>` - Display tag
 
 ## ETC
 
@@ -381,6 +403,38 @@ Default message pattern:
 `voicelog <chanResolvable>` - set any text channel as voicelog channel  
 `voicelog reset` - reset voice log channel
 
+### joinmsg
+
+> Set a message which will be sent into the defined channel when a member joins.
+
+| | |
+|---|---|
+| Permission | 4 |
+| Group | GUILD CONFIG |
+| Aliases | joinmessage |
+
+**Usage**  
+`joinmsg msg <message>` - Set the message of the join message.`joinmsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`joinmsg reset` - Reset and disable join messages.  
+  
+`[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
+
+### leavemsg
+
+> Set a message which will be sent into the defined channel when a member leaves.
+
+| | |
+|---|---|
+| Permission | 4 |
+| Group | GUILD CONFIG |
+| Aliases | leavemessage |
+
+**Usage**  
+`leavemsg msg <message>` - Set the message of the leave message.`leavemsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`leavemsg reset` - Reset and disable leave messages.  
+  
+`[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
+
 ## MODERATION
 
 ### clear
@@ -404,7 +458,7 @@ Default message pattern:
 
 | | |
 |---|---|
-| Permission | 5 |
+| Permission | 4 |
 | Group | MODERATION |
 | Aliases | mva |
 
