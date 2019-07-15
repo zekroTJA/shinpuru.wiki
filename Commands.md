@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 15 Jul 2019 09:23:35 UTC
+> Auto generated command manual | Mon, 15 Jul 2019 09:53:55 UTC
 
 # Command List
 
@@ -75,7 +75,7 @@
 	title  
 ```  
 **Colors:**  
-yellow, orange, red, pink, violet, blue, green, cyan, white, black
+cyan, green, violet, blue, yellow, orange, white, black, red, pink
 
 ### quote
 
@@ -171,12 +171,17 @@ Default message pattern:
 
 | | |
 |---|---|
-| Permission | 3 |
+| Permission | 0 |
 | Group | CHAT |
 | Aliases | t, note |
 
 **Usage**  
-
+`tag` - Display all created tags on the current guild  
+`tag create <identifier> <content>` - Create a tag  
+`tag edit <identifier|ID> <content>` - Edit a tag  
+`tag delete <identifier|ID>` - Delete a tag  
+`tag raw <identifier|ID>` - Display tags content as raw markdown  
+`tag <identifier|ID>` - Display tag
 
 ## ETC
 
@@ -419,7 +424,7 @@ Default message pattern:
 
 | | |
 |---|---|
-| Permission | 5 |
+| Permission | 4 |
 | Group | MODERATION |
 | Aliases | mva |
 
