@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 07 Aug 2019 07:52:07 UTC
+> Auto generated command manual | Wed, 07 Aug 2019 08:46:30 UTC
 
 # Command List
 
@@ -6,12 +6,13 @@
 - [say](#say)
 - [quote](#quote)
 - [vote](#vote)
-- [user](#user)
 - [twitch](#twitch)
+- [ghost](#ghost)
 - [exec](#exec)
 - [tag](#tag)
 
 ## ETC
+- [user](#user)
 - [id](#id)
 - [bug](#bug)
 - [stats](#stats)
@@ -20,6 +21,7 @@
 ## GENERAL
 - [help](#help)
 - [info](#info)
+- [ment](#ment)
 
 ## GLOBAL ADMIN
 - [game](#game)
@@ -43,9 +45,7 @@
 - [kick](#kick)
 - [ban](#ban)
 - [mute](#mute)
-- [ment](#ment)
 - [notify](#notify)
-- [ghost](#ghost)
 - [inv](#inv)
 
 # Command Details
@@ -58,7 +58,7 @@
 
 | | |
 |---|---|
-| Domain Name | sp.chat.say |
+| Permission | 3 |
 | Group | CHAT |
 | Aliases | msg |
 
@@ -77,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-red, blue, cyan, orange, black, pink, violet, green, yellow, white
+violet, blue, yellow, orange, white, black, red, pink, cyan, green
 
 ### quote
 
@@ -85,7 +85,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.chat.quote |
+| Permission | 0 |
 | Group | CHAT |
 | Aliases | q |
 
@@ -98,7 +98,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.chat.vote |
+| Permission | 0 |
 | Group | CHAT |
 | Aliases | poll |
 
@@ -108,26 +108,13 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 `vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
 
-### user
-
-> Get information about a user
-
-| | |
-|---|---|
-| Domain Name | sp.chat.profile |
-| Group | CHAT |
-| Aliases | u, profile |
-
-**Usage**  
-`profile (<userResolvable>)` - get user info
-
 ### twitch
 
 > Get notifications in channels when someone goes live on twitch
 
 | | |
 |---|---|
-| Domain Name | sp.chat.twitch |
+| Permission | 5 |
 | Group | CHAT |
 | Aliases | tn, twitchnotify |
 
@@ -136,13 +123,42 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 `twitch <twitchUsername>` - get notified in the current channel when the streamer goes online  
 `twitch remove <twitchUsername>` - remove monitor
 
+### ghost
+
+> Send a message when someone ghost pinged a member
+
+| | |
+|---|---|
+| Permission | 3 |
+| Group | CHAT |
+| Aliases | gp, ghostping, gping |
+
+**Usage**  
+`ghost` - display current ghost ping settings  
+`ghost set (<msgPattern>)` - Set a ghost ping message pattern. If no 2nd argument is provided, the default pattern will be used.  
+`ghost reset` - reset message and disable ghost ping warnings  
+  
+Usable variables in message pattern:  
+- `{@pinger}` - mention of the user sent the ghost ping  
+- `{pinger}` - username#discriminator of the user sent the ghost ping  
+- `{@pinged}` - mention of the user got ghost pinged  
+- `{pinged}` - username#discriminator of the user got ghost pinged  
+- `{msg}` - the content of the message which ghost pinged  
+  
+Default message pattern:  
+```  
+{pinger} ghost pinged {pinged} with message:  
+  
+{msg}  
+```
+
 ### exec
 
 > setup code execution of code embeds
 
 | | |
 |---|---|
-| Domain Name | sp.chat.exec |
+| Permission | 5 |
 | Group | CHAT |
 | Aliases | ex, execute, jdoodle |
 
@@ -157,7 +173,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.chat.tag |
+| Permission | 0 |
 | Group | CHAT |
 | Aliases | t, note |
 
@@ -171,13 +187,26 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 ## ETC
 
+### user
+
+> Get information about a user
+
+| | |
+|---|---|
+| Permission | 0 |
+| Group | ETC |
+| Aliases | u, profile |
+
+**Usage**  
+`profile (<userResolvable>)` - get user info
+
 ### id
 
 > Get the discord ID(s) by resolvable
 
 | | |
 |---|---|
-| Domain Name | sp.etc.id |
+| Permission | 0 |
 | Group | ETC |
 | Aliases | ids |
 
@@ -190,7 +219,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.etc.bug |
+| Permission | 0 |
 | Group | ETC |
 | Aliases | bugreport, issue, suggestion |
 
@@ -203,7 +232,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.etc.stats |
+| Permission | 0 |
 | Group | ETC |
 | Aliases | uptime, numbers |
 
@@ -216,7 +245,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.test |
+| Permission | 999 |
 | Group | ETC |
 | Aliases |  |
 
@@ -231,7 +260,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.etc.help |
+| Permission | 0 |
 | Group | GENERAL |
 | Aliases | h, ?, man |
 
@@ -245,12 +274,26 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.etc.info |
+| Permission | 0 |
 | Group | GENERAL |
 | Aliases | information, description, credits, version, invite |
 
 **Usage**  
 `info`
+
+### ment
+
+> toggle the mentionability of a role
+
+| | |
+|---|---|
+| Permission | 4 |
+| Group | GENERAL |
+| Aliases | mnt, mention, mentions |
+
+**Usage**  
+`ment` - display currently mentionable roles  
+`ment <roleResolvable> (g)` - make role mentioanble until you mention the role in a message on the guild. By attaching the parameter `g`, the role will be mentionable until this command will be exeuted on the role again.
 
 ## GLOBAL ADMIN
 
@@ -260,7 +303,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.game |
+| Permission | 999 |
 | Group | GLOBAL ADMIN |
 | Aliases | presence, botmsg |
 
@@ -276,7 +319,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.guild.admin.backup |
+| Permission | 9 |
 | Group | GUILD ADMIN |
 | Aliases | backups, bckp, guildbackup |
 
@@ -293,7 +336,7 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.prefix |
+| Permission | 10 |
 | Group | GUILD CONFIG |
 | Aliases | pre, guildpre, guildprefix |
 
@@ -307,22 +350,13 @@ red, blue, cyan, orange, black, pink, violet, green, yellow, white
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.perms |
+| Permission | 10 |
 | Group | GUILD CONFIG |
 | Aliases | perm, permlvl, plvl |
 
 **Usage**  
 `perms` - get current permission settings  
-`perms <PDNS> <RoleResolvable> (<RoleResolvable> ...)` - set permission for specific roles  
-  
-PDNS (permission domain name specifier) is used to define permissions to groups by domains. This specifier consists of two parts:  
-The allow (`+`) / disallow (`-`) part and the domain name (`sp.guilds.config.*` for example).  
-  
-For example, if you want to allow all guild moderation commands for moderators use `+sp.guild.mod.*`. If you want to disallow a role to use a specific command like `sp!ban`, you can do this by disallowing the specific domain name `-sp.guild.mod.ban`.  
-  
-Keep in mind:  
-`-` and `+` of the same domain always results in a disallow.  
-Higher level rules (like `sp.guild.config.*`) always override lower level rules (like `sp.guild.*`).
+`perms <LvL> <RoleResolvable> (<RoleResolvable> ...)` - set permission level for specific roles
 
 ### autorole
 
@@ -330,7 +364,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.autorole |
+| Permission | 9 |
 | Group | GUILD CONFIG |
 | Aliases | arole |
 
@@ -345,7 +379,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.modlog |
+| Permission | 6 |
 | Group | GUILD CONFIG |
 | Aliases | setmodlog, modlogchan, ml |
 
@@ -360,7 +394,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.voicelog |
+| Permission | 6 |
 | Group | GUILD CONFIG |
 | Aliases | setvoicelog, voicelogchan, vl |
 
@@ -375,7 +409,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.joinmsg |
+| Permission | 4 |
 | Group | GUILD CONFIG |
 | Aliases | joinmessage |
 
@@ -391,7 +425,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.leavemsg |
+| Permission | 4 |
 | Group | GUILD CONFIG |
 | Aliases | leavemessage |
 
@@ -409,7 +443,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.clear |
+| Permission | 8 |
 | Group | MODERATION |
 | Aliases | c, purge |
 
@@ -424,7 +458,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.mvall |
+| Permission | 4 |
 | Group | MODERATION |
 | Aliases | mva |
 
@@ -437,7 +471,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.report |
+| Permission | 5 |
 | Group | MODERATION |
 | Aliases | rep, warn |
 
@@ -460,7 +494,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.kick |
+| Permission | 6 |
 | Group | MODERATION |
 | Aliases | userkick |
 
@@ -473,7 +507,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.ban |
+| Permission | 8 |
 | Group | MODERATION |
 | Aliases | userban |
 
@@ -486,7 +520,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.mute |
+| Permission | 4 |
 | Group | MODERATION |
 | Aliases | m, silence |
 
@@ -496,27 +530,13 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 `mute list` - display muted users on this guild  
 `mute` - display currently set mute role
 
-### ment
-
-> toggle the mentionability of a role
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.ment |
-| Group | MODERATION |
-| Aliases | mnt, mention, mentions |
-
-**Usage**  
-`ment` - display currently mentionable roles  
-`ment <roleResolvable> (g)` - make role mentioanble until you mention the role in a message on the guild. By attaching the parameter `g`, the role will be mentionable until this command will be exeuted on the role again.
-
 ### notify
 
 > get, remove or setup the notify rule
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.notify |
+| Permission | 0 |
 | Group | MODERATION |
 | Aliases | n |
 
@@ -524,46 +544,17 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 `notify setup (<roleName>)` - creates the notify role and registers it for this command  
 `notify` - get or remove the role
 
-### ghost
-
-> Send a message when someone ghost pinged a member
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.ghostping |
-| Group | MODERATION |
-| Aliases | gp, ghostping, gping |
-
-**Usage**  
-`ghost` - display current ghost ping settings  
-`ghost set (<msgPattern>)` - Set a ghost ping message pattern. If no 2nd argument is provided, the default pattern will be used.  
-`ghost reset` - reset message and disable ghost ping warnings  
-  
-Usable variables in message pattern:  
-- `{@pinger}` - mention of the user sent the ghost ping  
-- `{pinger}` - username#discriminator of the user sent the ghost ping  
-- `{@pinged}` - mention of the user got ghost pinged  
-- `{pinged}` - username#discriminator of the user got ghost pinged  
-- `{msg}` - the content of the message which ghost pinged  
-  
-Default message pattern:  
-```  
-{pinger} ghost pinged {pinged} with message:  
-  
-{msg}  
-```
-
 ### inv
 
 > manage Discord invite blocking in chat
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.inviteblock |
+| Permission | 6 |
 | Group | MODERATION |
 | Aliases | invblock |
 
 **Usage**  
-`inv enable` - enable invite link blocking  
+`inv enable <permLvL>` - enable invite link blocking for members with permission level below passed level  
 `inv disable` - disable link blocking
 
