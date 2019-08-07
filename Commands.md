@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 07 Aug 2019 08:52:16 UTC
+> Auto generated command manual | Wed, 07 Aug 2019 09:23:31 UTC
 
 # Command List
 
@@ -77,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-pink, green, yellow, white, black, red, violet, blue, cyan, orange
+cyan, green, white, pink, violet, yellow, orange, black, red, blue
 
 ### quote
 
@@ -322,7 +322,9 @@ For example, if you want to allow all guild moderation commands for moderators u
   
 Keep in mind:  
 `-` and `+` of the same domain always results in a disallow.  
-Higher level rules (like `sp.guild.config.*`) always override lower level rules (like `sp.guild.*`).
+Higher level rules (like `sp.guild.config.*`) always override lower level rules (like `sp.guild.*`).  
+  
+[**Here**](https://github.com/zekroTJA/shinpuru/blob/master/docs/permissions-guide.md) you can find further information about the permission system.
 
 ### autorole
 
