@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 24 Aug 2019 12:22:41 UTC
+> Auto generated command manual | Tue, 27 Aug 2019 23:55:22 UTC
 
 # Command List
 
@@ -77,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-pink, violet, blue, green, white, red, yellow, orange, black, cyan
+violet, blue, cyan, orange, black, red, pink, green, yellow, white
 
 ### quote
 
@@ -382,7 +382,8 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Aliases | joinmessage |
 
 **Usage**  
-`joinmsg msg <message>` - Set the message of the join message.`joinmsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`joinmsg msg <message>` - Set the message of the join message.  
+`joinmsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
 `joinmsg reset` - Reset and disable join messages.  
   
 `[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
@@ -398,7 +399,8 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Aliases | leavemessage |
 
 **Usage**  
-`leavemsg msg <message>` - Set the message of the leave message.`leavemsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
+`leavemsg msg <message>` - Set the message of the leave message.  
+`leavemsg channel <ChannelIdentifier>` - Set the channel where the message will be sent into.  
 `leavemsg reset` - Reset and disable leave messages.  
   
 `[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
