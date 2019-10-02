@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 02 Oct 2019 11:59:55 UTC
+> Auto generated command manual | Wed, 02 Oct 2019 12:00:47 UTC
 
 # Command List
 
@@ -77,7 +77,7 @@
 	title  
 ```  
 **Colors:**  
-blue, cyan, green, orange, black, violet, pink, yellow, white, red
+orange, white, pink, violet, blue, yellow, black, red, cyan, green
 
 ### quote
 
@@ -520,7 +520,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 
 | | |
 |---|---|
-| Domain Name | sp.guild.mod.notify |
+| Domain Name | sp.chat.notify |
 | Group | MODERATION |
 | Aliases | n |
 
