@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 19 Feb 2020 15:08:03 UTC
+> Auto generated command manual | Wed, 19 Feb 2020 19:03:20 UTC
 
 # Explicit Sub Commands
 
@@ -92,7 +92,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-white, pink, blue, cyan, green, yellow, orange, black, red, violet
+blue, white, red, violet, cyan, green, yellow, orange, black, pink
 
 ### quote
 
@@ -105,7 +105,7 @@ white, pink, blue, cyan, green, yellow, orange, black, red, violet
 | Aliases | q |
 
 **Usage**  
-`quote <msgID/msgURL>`
+`quote <msgID/msgURL> (<comment>)`
 
 ### vote
 
@@ -122,6 +122,11 @@ white, pink, blue, cyan, green, yellow, orange, black, red, violet
 `vote list` - display currentltly running votes  
 `vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
 `vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
+
+
+**Sub Permission Rules**
+- **`sp.chat.vote.close`** `[EXPLICIT]` - Allows closing votes also from other users
+
 
 ### user
 
@@ -183,6 +188,12 @@ white, pink, blue, cyan, green, yellow, orange, black, red, violet
 `tag delete <identifier|ID>` - Delete a tag  
 `tag raw <identifier|ID>` - Display tags content as raw markdown  
 `tag <identifier|ID>` - Display tag
+
+
+**Sub Permission Rules**
+- **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
+- **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
+
 
 ## ETC
 
@@ -585,4 +596,9 @@ Default message pattern:
 **Usage**  
 `inv enable` - enable invite link blocking  
 `inv disable` - disable link blocking
+
+
+**Sub Permission Rules**
+- **`sp.guild.mod.inviteblock.send`** `[EXPLICIT]` - Allows sending invites even if invite block is enabled
+
 
