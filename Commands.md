@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 08 Apr 2020 07:04:43 UTC
+> Auto generated command manual | Wed, 08 Apr 2020 10:18:30 UTC
 
 # Explicit Sub Commands
 
@@ -51,6 +51,7 @@ The commands below have sub command permissions which must be set explicitly and
 - [voicelog](#voicelog)
 - [joinmsg](#joinmsg)
 - [leavemsg](#leavemsg)
+- [chanstats](#chanstats)
 
 ## MODERATION
 - [clear](#clear)
@@ -93,7 +94,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-blue, cyan, orange, black, pink, violet, yellow, white, red, green
+blue, cyan, green, yellow, white, black, violet, pink, orange, red
 
 ### quote
 
@@ -445,6 +446,21 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 `leavemsg reset` - Reset and disable leave messages.  
   
 `[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
+
+### chanstats
+
+> get channel contribution statistics
+
+| | |
+|---|---|
+| Domain Name | sp.chat.chanstats |
+| Group | GUILD CONFIG |
+| Aliases | cstats |
+
+**Usage**  
+`chanstats (<ChannelIdentifier>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>)` - get channel stats by attachments
 
 ## MODERATION
 
