@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 21 Jun 2020 22:02:52 UTC
+> Auto generated command manual | Mon, 22 Jun 2020 13:57:52 UTC
 
 # Explicit Sub Commands
 
@@ -94,7 +94,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-red, violet, orange, black, yellow, white, pink, blue, cyan, green
+blue, green, white, black, red, pink, violet, cyan, yellow, orange
 
 ### quote
 
@@ -458,9 +458,9 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Aliases | cstats |
 
 **Usage**  
-`chanstats (<ChannelIdentifier>)` - get channel stats  
-`chanstats msgs (<ChannelIdentifier>)` - get channel stats by messages  
-`chanstats att (<ChannelIdentifier>)` - get channel stats by attachments
+`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
 
 ## MODERATION
 
