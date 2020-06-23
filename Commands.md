@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 23 Jun 2020 07:17:57 UTC
+> Auto generated command manual | Tue, 23 Jun 2020 07:56:47 UTC
 
 # Explicit Sub Commands
 
@@ -94,7 +94,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-violet, blue, cyan, pink, green, yellow, orange, white, black, red
+blue, yellow, orange, black, pink, violet, green, white, red, cyan
 
 ### quote
 
@@ -549,7 +549,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 |---|---|
 | Domain Name | sp.guild.mod.mute |
 | Group | MODERATION |
-| Aliases | m, silence |
+| Aliases | m, silence, unmute, um, unsilence |
 
 **Usage**  
 `mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
