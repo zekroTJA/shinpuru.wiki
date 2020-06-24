@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 24 Jun 2020 09:49:20 UTC
+> Auto generated command manual | Wed, 24 Jun 2020 09:54:00 UTC
 
 # Explicit Sub Commands
 
@@ -95,7 +95,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-white, black, pink, blue, cyan, green, yellow, orange, red, violet
+red, orange, white, black, green, yellow, pink, violet, blue, cyan
 
 ### quote
 
@@ -182,7 +182,7 @@ white, black, pink, blue, cyan, green, yellow, orange, red, violet
 |---|---|
 | Domain Name | sp.chat.tag |
 | Group | CHAT |
-| Aliases | t, note |
+| Aliases | t, note, tags |
 
 **Usage**  
 `tag` - Display all created tags on the current guild  
