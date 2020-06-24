@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 23 Jun 2020 07:56:47 UTC
+> Auto generated command manual | Wed, 24 Jun 2020 09:49:20 UTC
 
 # Explicit Sub Commands
 
@@ -13,6 +13,7 @@ The commands below have sub command permissions which must be set explicitly and
 ### tag
 
 - **`sp.chat.tag.create`** - Allows creating tags
+- **`sp.chat.tag.edit`** - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** - Allows deleting tags (of every user)
 
 # Command List
@@ -94,7 +95,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-blue, yellow, orange, black, pink, violet, green, white, red, cyan
+white, black, pink, blue, cyan, green, yellow, orange, red, violet
 
 ### quote
 
@@ -194,6 +195,7 @@ blue, yellow, orange, black, pink, violet, green, white, red, cyan
 
 **Sub Permission Rules**
 - **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
+- **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
 
 
