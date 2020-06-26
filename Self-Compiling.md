@@ -1,8 +1,8 @@
 # Requirements
 - [git](https://git-scm.com/downloads)
-- [dep](https://github.com/golang/dep)
-- [go compiler toolchain](https://golang.org/doc/install)
+- [go compiler toolchain](https://golang.org/doc/install) *(> v1.12)*
 - gcc *(if you are using Windows, you can use the [TDM-GCC toolcahin](https://sourceforge.net/projects/tdm-gcc))*
+- [Node.JS and npm](https://nodejs.org/en/download)
 
 If you are using windows:
 - git bash  
@@ -15,50 +15,44 @@ You can download the lastest soucres from master branch as zip archive [**here**
 git clone https://github.com/zekroTJA/shinpuru.git
 ```
 
-Now, you can compile the binaries by using the Makefile:
+# Compiling
+
+You have teh following two options to compile shinpuru.
+
+## A) Using make
+
+You can compile the binaries and web assets by using the Makefile:
 ```
 $ make
 ```
-*If you want to use this on windows, you should do this in gitbash.*
 
-Else, follow the steps below:
+A `bin` directory will be generated including the self-contained `shinpuru_<version>` binary and the web assets.
 
-Create the following directory tree and move the repository into this directory.
+## B) Step by set compiling
+
+First of all, create a directory with the name `bin`.
 ```
-src/github.com/zekroTJA/shinpuru
-```
-So, the structure should look like following:
-```
-src                               
-└───github.com                    
-    └───zekroTJA                  
-        └───shinpuru              
-            ├───.github           
-            │   └───ISSUE_TEMPLATE
-            ├───commands          
-            ├───core              
-            ├───docs              
-            ├───listeners         
-            ├───scripts           
-            └───util
+$ mkdir bin
 ```
 
-### Compiling
-
-First of all, set your gopath to the current root directory *(where the `src` folder is)*:
+After that, build the shinpuru backend binary.
 ```
-# for example:
-$ export GOPATH=~/shinpuru/
+$ go build -o bin/shinpuru ./cmd/shinpuru/main.go
 ```
 
-Then, enter the repositories root directory *(the `shinpuru` folder)* and execute the build script:
+Now, change directory to the web dir.
 ```
-$ bash scripts/build.sh
+$ cd web
 ```
-This script does the following things:
-- downloads all required dependencies
-- sets the git tag and commit hash as ldflags
-- base64 encodes the database schemes, which will be executes at the very first start of the bot to set up dhe database, and sets the encoded strings as ldflags
-- builds the final binary
 
-The binary will be found as `./shinpuru` *(or as `./shinpuru.exe` on Windows)* in the repositories main directory.
+Following, install all required node dependencies.
+```
+$ npm install
+```
+
+In the next step, build the frontend assets.
+```
+$ npx ng build --prod --output-path ../bin/web/dist/web
+```
+
+Now, all assets and binaries you need are in the `bin` location.
