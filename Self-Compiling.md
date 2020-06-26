@@ -28,7 +28,7 @@ $ make
 
 A `bin` directory will be generated including the self-contained `shinpuru_<version>` binary and the web assets.
 
-## B) Step by set compiling
+## B) Step by step manual compiling
 
 First of all, create a directory with the name `bin`.
 ```
