@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 26 Jun 2020 13:33:35 UTC
+> Auto generated command manual | Fri, 26 Jun 2020 14:14:00 UTC
 
 # Explicit Sub Commands
 
@@ -13,6 +13,7 @@ The commands below have sub command permissions which must be set explicitly and
 ### tag
 
 - **`sp.chat.tag.create`** - Allows creating tags
+- **`sp.chat.tag.edit`** - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** - Allows deleting tags (of every user)
 
 # Command List
@@ -94,7 +95,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-violet, yellow, orange, white, black, pink, blue, cyan, green, red
+blue, cyan, orange, black, red, violet, green, yellow, white, pink
 
 ### quote
 
@@ -181,7 +182,7 @@ violet, yellow, orange, white, black, pink, blue, cyan, green, red
 |---|---|
 | Domain Name | sp.chat.tag |
 | Group | CHAT |
-| Aliases | t, note |
+| Aliases | t, note, tags |
 
 **Usage**  
 `tag` - Display all created tags on the current guild  
@@ -194,6 +195,7 @@ violet, yellow, orange, white, black, pink, blue, cyan, green, red
 
 **Sub Permission Rules**
 - **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
+- **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
 
 
@@ -458,9 +460,9 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Aliases | cstats |
 
 **Usage**  
-`chanstats (<ChannelIdentifier>)` - get channel stats  
-`chanstats msgs (<ChannelIdentifier>)` - get channel stats by messages  
-`chanstats att (<ChannelIdentifier>)` - get channel stats by attachments
+`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
 
 ## MODERATION
 
@@ -549,7 +551,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 |---|---|
 | Domain Name | sp.guild.mod.mute |
 | Group | MODERATION |
-| Aliases | m, silence |
+| Aliases | m, silence, unmute, um, unsilence |
 
 **Usage**  
 `mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
