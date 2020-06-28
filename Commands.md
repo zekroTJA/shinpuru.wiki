@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 28 Jun 2020 00:12:34 UTC
+> Auto generated command manual | Sun, 28 Jun 2020 08:27:03 UTC
 
 # Explicit Sub Commands
 
@@ -13,7 +13,6 @@ The commands below have sub command permissions which must be set explicitly and
 ### tag
 
 - **`sp.chat.tag.create`** - Allows creating tags
-- **`sp.chat.tag.edit`** - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** - Allows deleting tags (of every user)
 
 # Command List
@@ -95,7 +94,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-red, cyan, orange, white, black, pink, violet, blue, green, yellow
+blue, cyan, green, violet, pink, yellow, orange, white, black, red
 
 ### quote
 
@@ -182,7 +181,7 @@ red, cyan, orange, white, black, pink, violet, blue, green, yellow
 |---|---|
 | Domain Name | sp.chat.tag |
 | Group | CHAT |
-| Aliases | t, note, tags |
+| Aliases | t, note |
 
 **Usage**  
 `tag` - Display all created tags on the current guild  
@@ -195,7 +194,6 @@ red, cyan, orange, white, black, pink, violet, blue, green, yellow
 
 **Sub Permission Rules**
 - **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
-- **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
 
 
@@ -327,8 +325,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 **Usage**  
 `backup <enable|disable>` - enable or disable backups for your guild  
 `backup (list)` - list all saved backups  
-`backup restore <id>` - restore a backup  
-`backup purge` - delete all backups of the guild
+`backup restore <id>` - restore a backup
 
 ## GUILD CONFIG
 
@@ -461,9 +458,9 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Aliases | cstats |
 
 **Usage**  
-`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
-`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
-`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
+`chanstats (<ChannelIdentifier>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>)` - get channel stats by attachments
 
 ## MODERATION
 
@@ -552,7 +549,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 |---|---|
 | Domain Name | sp.guild.mod.mute |
 | Group | MODERATION |
-| Aliases | m, silence, unmute, um, unsilence |
+| Aliases | m, silence |
 
 **Usage**  
 `mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
