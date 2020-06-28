@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 28 Jun 2020 00:03:28 UTC
+> Auto generated command manual | Sun, 28 Jun 2020 00:12:34 UTC
 
 # Explicit Sub Commands
 
@@ -95,7 +95,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-orange, white, red, cyan, green, yellow, pink, violet, blue, black
+red, cyan, orange, white, black, pink, violet, blue, green, yellow
 
 ### quote
 
@@ -328,7 +328,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 `backup <enable|disable>` - enable or disable backups for your guild  
 `backup (list)` - list all saved backups  
 `backup restore <id>` - restore a backup  
-`backup perge` - delete all backups of the guild
+`backup purge` - delete all backups of the guild
 
 ## GUILD CONFIG
 
