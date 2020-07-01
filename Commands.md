@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 01 Jul 2020 20:56:11 UTC
+> Auto generated command manual | Wed, 01 Jul 2020 21:00:52 UTC
 
 # Explicit Sub Commands
 
@@ -7,6 +7,9 @@ The commands below have sub command permissions which must be set explicitly and
 ### vote
 
 - **`sp.chat.vote.close`** - Allows closing votes also from other users
+### notify
+
+- **`sp.chat.notify.setup`** - Allows setting up the notify role for this guild.
 ### inv
 
 - **`sp.guild.mod.inviteblock.send`** - Allows sending invites even if invite block is enabled
@@ -95,7 +98,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-orange, red, pink, cyan, yellow, black, violet, blue, green, white
+violet, green, white, black, red, pink, blue, cyan, yellow, orange
 
 ### quote
 
@@ -587,6 +590,11 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 **Usage**  
 `notify setup (<roleName>)` - creates the notify role and registers it for this command  
 `notify` - get or remove the role
+
+
+**Sub Permission Rules**
+- **`sp.chat.notify.setup`** `[EXPLICIT]` - Allows setting up the notify role for this guild.
+
 
 ### ghost
 
