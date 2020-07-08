@@ -1,19 +1,19 @@
-> Auto generated command manual | Tue, 07 Jul 2020 22:24:13 UTC
+> Auto generated command manual | Wed, 08 Jul 2020 07:56:39 UTC
 
 # Explicit Sub Commands
 
 The commands below have sub command permissions which must be set explicitly and can not be applied by wildcards (`*`). So here you have them if you want to allow them for specific roles:
 
-### vote
+**vote**
 
 - **`sp.chat.vote.close`** - Allows closing votes also from other users
-### notify
+**notify**
 
 - **`sp.chat.notify.setup`** - Allows setting up the notify role for this guild.
-### inv
+**inv**
 
 - **`sp.guild.mod.inviteblock.send`** - Allows sending invites even if invite block is enabled
-### tag
+**tag**
 
 - **`sp.chat.tag.create`** - Allows creating tags
 - **`sp.chat.tag.edit`** - Allows editing tags (of every user)
@@ -98,7 +98,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-white, black, red, violet, blue, orange, pink, cyan, green, yellow
+red, pink, violet, blue, green, yellow, orange, cyan, white, black
 
 ### quote
 
