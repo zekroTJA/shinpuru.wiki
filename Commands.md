@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 08 Jul 2020 08:27:18 UTC
+> Auto generated command manual | Wed, 08 Jul 2020 08:32:39 UTC
 
 # Explicit Sub Commands
 
@@ -39,7 +39,6 @@ The commands below have sub command permissions which must be set explicitly and
 - [bug](#bug)
 - [stats](#stats)
 - [snowflake](#snowflake)
-- [test](#test)
 
 ## GENERAL
 - [help](#help)
@@ -102,7 +101,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-red, violet, cyan, green, white, black, pink, blue, yellow, orange
+yellow, red, pink, violet, blue, cyan, green, orange, white, black
 
 ### quote
 
@@ -260,19 +259,6 @@ red, violet, cyan, green, white, black, pink, blue, yellow, orange
 **Usage**  
 `snowflake <snowflake> (dc/sp)` - get snowflake information  
 If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation mode for the snowflake. With nothing given, the mode will be chosen automatically.
-
-### test
-
-> just for testing purposes
-
-| | |
-|---|---|
-| Domain Name | sp.test |
-| Group | ETC |
-| Aliases |  |
-
-**Usage**  
-
 
 ## GENERAL
 
