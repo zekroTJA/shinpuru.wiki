@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 08 Jul 2020 07:56:39 UTC
+> Auto generated command manual | Wed, 08 Jul 2020 08:03:06 UTC
 
 # Explicit Sub Commands
 
@@ -7,17 +7,21 @@ The commands below have sub command permissions which must be set explicitly and
 **vote**
 
 - **`sp.chat.vote.close`** - Allows closing votes also from other users
+
 **notify**
 
 - **`sp.chat.notify.setup`** - Allows setting up the notify role for this guild.
+
 **inv**
 
 - **`sp.guild.mod.inviteblock.send`** - Allows sending invites even if invite block is enabled
+
 **tag**
 
 - **`sp.chat.tag.create`** - Allows creating tags
 - **`sp.chat.tag.edit`** - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** - Allows deleting tags (of every user)
+
 
 # Command List
 
@@ -98,7 +102,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-red, pink, violet, blue, green, yellow, orange, cyan, white, black
+violet, green, red, blue, cyan, yellow, orange, white, black, pink
 
 ### quote
 
