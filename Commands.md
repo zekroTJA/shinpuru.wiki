@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 08 Jul 2020 08:32:39 UTC
+> Auto generated command manual | Wed, 08 Jul 2020 12:17:16 UTC
 
 # Explicit Sub Commands
 
@@ -33,6 +33,7 @@ The commands below have sub command permissions which must be set explicitly and
 - [twitch](#twitch)
 - [exec](#exec)
 - [tag](#tag)
+- [chanstats](#chanstats)
 
 ## ETC
 - [id](#id)
@@ -58,7 +59,6 @@ The commands below have sub command permissions which must be set explicitly and
 - [voicelog](#voicelog)
 - [joinmsg](#joinmsg)
 - [leavemsg](#leavemsg)
-- [chanstats](#chanstats)
 
 ## MODERATION
 - [clear](#clear)
@@ -101,7 +101,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-yellow, red, pink, violet, blue, cyan, green, orange, white, black
+orange, white, pink, cyan, green, yellow, black, red, violet, blue
 
 ### quote
 
@@ -204,6 +204,21 @@ yellow, red, pink, violet, blue, cyan, green, orange, white, black
 - **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
 
+
+### chanstats
+
+> get channel contribution statistics
+
+| | |
+|---|---|
+| Domain Name | sp.chat.chanstats |
+| Group | CHAT |
+| Aliases | cstats |
+
+**Usage**  
+`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
 
 ## ETC
 
@@ -442,21 +457,6 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 `leavemsg reset` - Reset and disable leave messages.  
   
 `[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
-
-### chanstats
-
-> get channel contribution statistics
-
-| | |
-|---|---|
-| Domain Name | sp.chat.chanstats |
-| Group | GUILD CONFIG |
-| Aliases | cstats |
-
-**Usage**  
-`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
-`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
-`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
 
 ## MODERATION
 
