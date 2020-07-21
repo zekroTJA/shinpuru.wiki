@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 21 Jul 2020 09:08:43 UTC
+> Auto generated command manual | Tue, 21 Jul 2020 09:46:23 UTC
 
 # Explicit Sub Commands
 
@@ -85,6 +85,7 @@ The commands below have sub command permissions which must be set explicitly and
 | Domain Name | sp.chat.say |
 | Group | CHAT |
 | Aliases | msg |
+| DM Capable | Yes |
 
 **Usage**  
 `say [flags] <message>`  
@@ -101,7 +102,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-pink, violet, blue, green, orange, red, cyan, yellow, white, black
+violet, blue, cyan, orange, white, red, pink, green, yellow, black
 
 ### quote
 
@@ -112,6 +113,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.quote |
 | Group | CHAT |
 | Aliases | q |
+| DM Capable | No |
 
 **Usage**  
 `quote <msgID/msgURL> (<comment>)`
@@ -125,6 +127,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.vote |
 | Group | CHAT |
 | Aliases | poll |
+| DM Capable | No |
 
 **Usage**  
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
@@ -146,6 +149,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.profile |
 | Group | CHAT |
 | Aliases | u, profile |
+| DM Capable | No |
 
 **Usage**  
 `profile (<userResolvable>)` - get user info
@@ -159,6 +163,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.twitch |
 | Group | CHAT |
 | Aliases | tn, twitchnotify |
+| DM Capable | No |
 
 **Usage**  
 `twitch` - list all currently monitored twitch channels  
@@ -174,6 +179,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.exec |
 | Group | CHAT |
 | Aliases | ex, execute, jdoodle |
+| DM Capable | No |
 
 **Usage**  
 `exec setup` - enter jdoodle setup  
@@ -189,6 +195,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.tag |
 | Group | CHAT |
 | Aliases | t, note, tags |
+| DM Capable | No |
 
 **Usage**  
 `tag` - Display all created tags on the current guild  
@@ -214,6 +221,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.chat.chanstats |
 | Group | CHAT |
 | Aliases | cstats |
+| DM Capable | No |
 
 **Usage**  
 `chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
@@ -231,6 +239,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.etc.id |
 | Group | ETC |
 | Aliases | ids |
+| DM Capable | No |
 
 **Usage**  
 `id (<resolvable>)`
@@ -244,6 +253,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.etc.bug |
 | Group | ETC |
 | Aliases | bugreport, issue, suggestion |
+| DM Capable | Yes |
 
 **Usage**  
 `bug`
@@ -257,6 +267,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.etc.stats |
 | Group | ETC |
 | Aliases | uptime, numbers |
+| DM Capable | Yes |
 
 **Usage**  
 `stats`
@@ -270,6 +281,7 @@ pink, violet, blue, green, orange, red, cyan, yellow, white, black
 | Domain Name | sp.etc.snowflake |
 | Group | ETC |
 | Aliases | sf |
+| DM Capable | Yes |
 
 **Usage**  
 `snowflake <snowflake> (dc/sp)` - get snowflake information  
@@ -286,6 +298,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.etc.help |
 | Group | GENERAL |
 | Aliases | h, ?, man |
+| DM Capable | Yes |
 
 **Usage**  
 `help` - display command list  
@@ -300,6 +313,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.etc.info |
 | Group | GENERAL |
 | Aliases | information, description, credits, version, invite |
+| DM Capable | Yes |
 
 **Usage**  
 `info`
@@ -315,6 +329,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.game |
 | Group | GLOBAL ADMIN |
 | Aliases | presence, botmsg |
+| DM Capable | Yes |
 
 **Usage**  
 `game msg <displayMessage>` - set the presence game text  
@@ -331,6 +346,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.guild.admin.backup |
 | Group | GUILD ADMIN |
 | Aliases | backups, bckp, guildbackup |
+| DM Capable | No |
 
 **Usage**  
 `backup <enable|disable>` - enable or disable backups for your guild  
@@ -349,6 +365,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.guild.config.prefix |
 | Group | GUILD CONFIG |
 | Aliases | pre, guildpre, guildprefix |
+| DM Capable | No |
 
 **Usage**  
 `prefix` - display current guilds prefix  
@@ -363,6 +380,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 | Domain Name | sp.guild.config.perms |
 | Group | GUILD CONFIG |
 | Aliases | perm, permlvl, plvl |
+| DM Capable | No |
 
 **Usage**  
 `perms` - get current permission settings  
@@ -388,6 +406,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.config.autorole |
 | Group | GUILD CONFIG |
 | Aliases | arole |
+| DM Capable | No |
 
 **Usage**  
 `autorole` - display currently set autorole  
@@ -403,6 +422,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.config.modlog |
 | Group | GUILD CONFIG |
 | Aliases | setmodlog, modlogchan, ml |
+| DM Capable | No |
 
 **Usage**  
 `modlog` - set this channel as modlog channel  
@@ -418,6 +438,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.config.voicelog |
 | Group | GUILD CONFIG |
 | Aliases | setvoicelog, voicelogchan, vl |
+| DM Capable | No |
 
 **Usage**  
 `voicelog` - set this channel as voicelog channel  
@@ -433,6 +454,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.config.joinmsg |
 | Group | GUILD CONFIG |
 | Aliases | joinmessage |
+| DM Capable | No |
 
 **Usage**  
 `joinmsg msg <message>` - Set the message of the join message.  
@@ -450,6 +472,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.config.leavemsg |
 | Group | GUILD CONFIG |
 | Aliases | leavemessage |
+| DM Capable | No |
 
 **Usage**  
 `leavemsg msg <message>` - Set the message of the leave message.  
@@ -469,6 +492,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.mod.clear |
 | Group | MODERATION |
 | Aliases | c, purge |
+| DM Capable | Yes |
 
 **Usage**  
 `clear` - delete last message  
@@ -484,6 +508,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.mod.mvall |
 | Group | MODERATION |
 | Aliases | mva |
+| DM Capable | No |
 
 **Usage**  
 `mvall <otherChanResolvable>`
@@ -497,6 +522,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | Domain Name | sp.guild.mod.report |
 | Group | MODERATION |
 | Aliases | rep, warn |
+| DM Capable | No |
 
 **Usage**  
 `report <userResolvable>` - list all reports of a user  
@@ -520,6 +546,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.guild.mod.kick |
 | Group | MODERATION |
 | Aliases | userkick |
+| DM Capable | No |
 
 **Usage**  
 `kick <UserResolvable> <Reason>`
@@ -533,6 +560,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.guild.mod.ban |
 | Group | MODERATION |
 | Aliases | userban |
+| DM Capable | No |
 
 **Usage**  
 `ban <UserResolvable> <Reason>`
@@ -546,6 +574,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.guild.mod.mute |
 | Group | MODERATION |
 | Aliases | m, silence, unmute, um, unsilence |
+| DM Capable | No |
 
 **Usage**  
 `mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
@@ -562,6 +591,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.guild.mod.ment |
 | Group | MODERATION |
 | Aliases | mnt, mention, mentions |
+| DM Capable | No |
 
 **Usage**  
 `ment` - display currently mentionable roles  
@@ -576,6 +606,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.chat.notify |
 | Group | MODERATION |
 | Aliases | n |
+| DM Capable | No |
 
 **Usage**  
 `notify setup (<roleName>)` - creates the notify role and registers it for this command  
@@ -595,6 +626,7 @@ Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with th
 | Domain Name | sp.guild.mod.ghostping |
 | Group | MODERATION |
 | Aliases | gp, ghostping, gping |
+| DM Capable | No |
 
 **Usage**  
 `ghost` - display current ghost ping settings  
@@ -624,6 +656,7 @@ Default message pattern:
 | Domain Name | sp.guild.mod.inviteblock |
 | Group | MODERATION |
 | Aliases | invblock |
+| DM Capable | No |
 
 **Usage**  
 `inv enable` - enable invite link blocking  
