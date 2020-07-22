@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 21 Jul 2020 18:13:03 UTC
+> Auto generated command manual | Wed, 22 Jul 2020 06:45:04 UTC
 
 # Explicit Sub Commands
 
@@ -97,12 +97,12 @@ The commands below have sub command permissions which must be set explicitly and
 -f string  
 	footer  
 -raw string  
-	raw embed from json (see https://discordapp.com/developers/docs/resources/channel#embed-object)  
+	raw embed from json (see https://discord.com/developers/docs/resources/channel#embed-object)  
 -t string  
 	title  
 ```  
 **Colors:**  
-cyan, yellow, orange, white, blue, pink, violet, green, black, red
+violet, cyan, orange, black, red, blue, green, yellow, white, pink
 
 ### quote
 
