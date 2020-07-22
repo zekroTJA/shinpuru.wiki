@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 22 Jul 2020 06:45:04 UTC
+> Auto generated command manual | Wed, 22 Jul 2020 07:40:58 UTC
 
 # Explicit Sub Commands
 
@@ -102,7 +102,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-violet, cyan, orange, black, red, blue, green, yellow, white, pink
+cyan, yellow, white, black, red, blue, green, orange, pink, violet
 
 ### quote
 
@@ -133,7 +133,7 @@ violet, cyan, orange, black, red, blue, green, yellow, white, pink
 `vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
 `vote list` - display currentltly running votes  
 `vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
-`vote close (<VoteID>|all)` - close your last vote, a vote by ID or all your open votes
+`vote close (<VoteID>|all) (nochart|nc)` - close your last vote, a vote by ID or all your open votes
 
 
 **Sub Permission Rules**
