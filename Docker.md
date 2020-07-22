@@ -1,4 +1,4 @@
-You can use the provided pre-built Docker images provided by [**Docker Hub**](https://cloud.docker.com/u/zekro/repository/docker/zekro/shinpuru).
+You can use the provided pre-built Docker images provided by [**Docker Hub**](https://hub.docker.com/r/zekro/shinpuru).
 
 <a href="https://hub.docker.com/r/zekro/shinpuru"><img alt="Docker Cloud Automated build" src="https://img.shields.io/docker/cloud/automated/zekro/shinpuru.svg?color=cyan&logo=docker&logoColor=cyan&style=for-the-badge"></a>
 
