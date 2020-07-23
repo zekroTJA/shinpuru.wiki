@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 22 Jul 2020 15:27:50 UTC
+> Auto generated command manual | Thu, 23 Jul 2020 09:44:57 UTC
 
 # Explicit Sub Commands
 
@@ -26,20 +26,20 @@ The commands below have sub command permissions which must be set explicitly and
 # Command List
 
 ## CHAT
-- [say](#say)
-- [quote](#quote)
-- [vote](#vote)
-- [user](#user)
-- [twitch](#twitch)
-- [exec](#exec)
-- [tag](#tag)
 - [chanstats](#chanstats)
+- [exec](#exec)
+- [quote](#quote)
+- [say](#say)
+- [tag](#tag)
+- [twitch](#twitch)
+- [user](#user)
+- [vote](#vote)
 
 ## ETC
-- [id](#id)
 - [bug](#bug)
-- [stats](#stats)
+- [id](#id)
 - [snowflake](#snowflake)
+- [stats](#stats)
 
 ## GENERAL
 - [help](#help)
@@ -52,29 +52,75 @@ The commands below have sub command permissions which must be set explicitly and
 - [backup](#backup)
 
 ## GUILD CONFIG
-- [prefix](#prefix)
-- [perms](#perms)
 - [autorole](#autorole)
-- [modlog](#modlog)
-- [voicelog](#voicelog)
 - [joinmsg](#joinmsg)
 - [leavemsg](#leavemsg)
+- [modlog](#modlog)
+- [perms](#perms)
+- [prefix](#prefix)
+- [voicelog](#voicelog)
 
 ## MODERATION
-- [clear](#clear)
-- [mvall](#mvall)
-- [report](#report)
-- [kick](#kick)
 - [ban](#ban)
-- [mute](#mute)
-- [ment](#ment)
-- [notify](#notify)
+- [clear](#clear)
 - [ghost](#ghost)
 - [inv](#inv)
+- [kick](#kick)
+- [ment](#ment)
+- [mute](#mute)
+- [mvall](#mvall)
+- [notify](#notify)
+- [report](#report)
 
 # Command Details
 
 ## CHAT
+
+### chanstats
+
+> get channel contribution statistics
+
+| | |
+|---|---|
+| Domain Name | sp.chat.chanstats |
+| Group | CHAT |
+| Aliases | cstats |
+| DM Capable | No |
+
+**Usage**  
+`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
+`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
+`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
+
+### exec
+
+> setup code execution of code embeds
+
+| | |
+|---|---|
+| Domain Name | sp.chat.exec |
+| Group | CHAT |
+| Aliases | ex, execute, jdoodle |
+| DM Capable | No |
+
+**Usage**  
+`exec setup` - enter jdoodle setup  
+`exec reset` - disable and delete token from database  
+
+
+### quote
+
+> quote a message from any chat
+
+| | |
+|---|---|
+| Domain Name | sp.chat.quote |
+| Group | CHAT |
+| Aliases | q |
+| DM Capable | No |
+
+**Usage**  
+`quote <msgID/msgURL> (<comment>)`
 
 ### say
 
@@ -102,89 +148,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-pink, violet, yellow, white, black, red, blue, cyan, green, orange
-
-### quote
-
-> quote a message from any chat
-
-| | |
-|---|---|
-| Domain Name | sp.chat.quote |
-| Group | CHAT |
-| Aliases | q |
-| DM Capable | No |
-
-**Usage**  
-`quote <msgID/msgURL> (<comment>)`
-
-### vote
-
-> create and manage polls
-
-| | |
-|---|---|
-| Domain Name | sp.chat.vote |
-| Group | CHAT |
-| Aliases | poll |
-| DM Capable | No |
-
-**Usage**  
-`vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
-`vote list` - display currentltly running votes  
-`vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
-`vote close (<VoteID>|all) (nochart|nc)` - close your last vote, a vote by ID or all your open votes
-
-
-**Sub Permission Rules**
-- **`sp.chat.vote.close`** `[EXPLICIT]` - Allows closing votes also from other users
-
-
-### user
-
-> Get information about a user
-
-| | |
-|---|---|
-| Domain Name | sp.chat.profile |
-| Group | CHAT |
-| Aliases | u, profile |
-| DM Capable | No |
-
-**Usage**  
-`profile (<userResolvable>)` - get user info
-
-### twitch
-
-> Get notifications in channels when someone goes live on twitch
-
-| | |
-|---|---|
-| Domain Name | sp.chat.twitch |
-| Group | CHAT |
-| Aliases | tn, twitchnotify |
-| DM Capable | No |
-
-**Usage**  
-`twitch` - list all currently monitored twitch channels  
-`twitch <twitchUsername>` - get notified in the current channel when the streamer goes online  
-`twitch remove <twitchUsername>` - remove monitor
-
-### exec
-
-> setup code execution of code embeds
-
-| | |
-|---|---|
-| Domain Name | sp.chat.exec |
-| Group | CHAT |
-| Aliases | ex, execute, jdoodle |
-| DM Capable | No |
-
-**Usage**  
-`exec setup` - enter jdoodle setup  
-`exec reset` - disable and delete token from database  
-
+cyan, green, yellow, orange, red, violet, blue, white, black, pink
 
 ### tag
 
@@ -212,37 +176,59 @@ pink, violet, yellow, white, black, red, blue, cyan, green, orange
 - **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
 
 
-### chanstats
+### twitch
 
-> get channel contribution statistics
+> Get notifications in channels when someone goes live on twitch
 
 | | |
 |---|---|
-| Domain Name | sp.chat.chanstats |
+| Domain Name | sp.chat.twitch |
 | Group | CHAT |
-| Aliases | cstats |
+| Aliases | tn, twitchnotify |
 | DM Capable | No |
 
 **Usage**  
-`chanstats (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats  
-`chanstats msgs (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by messages  
-`chanstats att (<ChannelIdentifier>) (limit:<nLimit>)` - get channel stats by attachments
+`twitch` - list all currently monitored twitch channels  
+`twitch <twitchUsername>` - get notified in the current channel when the streamer goes online  
+`twitch remove <twitchUsername>` - remove monitor
+
+### user
+
+> Get information about a user
+
+| | |
+|---|---|
+| Domain Name | sp.chat.profile |
+| Group | CHAT |
+| Aliases | u, profile |
+| DM Capable | No |
+
+**Usage**  
+`profile (<userResolvable>)` - get user info
+
+### vote
+
+> create and manage polls
+
+| | |
+|---|---|
+| Domain Name | sp.chat.vote |
+| Group | CHAT |
+| Aliases | poll |
+| DM Capable | No |
+
+**Usage**  
+`vote <description> | <possibility1> | <possibility2> (| <possibility3> ...)` - create vote  
+`vote list` - display currentltly running votes  
+`vote expire <duration> (<voteID>)` - set expire to last created (or specified) vote  
+`vote close (<VoteID>|all) (nochart|nc)` - close your last vote, a vote by ID or all your open votes
+
+
+**Sub Permission Rules**
+- **`sp.chat.vote.close`** `[EXPLICIT]` - Allows closing votes also from other users
+
 
 ## ETC
-
-### id
-
-> Get the discord ID(s) by resolvable
-
-| | |
-|---|---|
-| Domain Name | sp.etc.id |
-| Group | ETC |
-| Aliases | ids |
-| DM Capable | No |
-
-**Usage**  
-`id (<resolvable>)`
 
 ### bug
 
@@ -258,19 +244,19 @@ pink, violet, yellow, white, black, red, blue, cyan, green, orange
 **Usage**  
 `bug`
 
-### stats
+### id
 
-> display some stats like uptime or guilds/user count
+> Get the discord ID(s) by resolvable
 
 | | |
 |---|---|
-| Domain Name | sp.etc.stats |
+| Domain Name | sp.etc.id |
 | Group | ETC |
-| Aliases | uptime, numbers |
-| DM Capable | Yes |
+| Aliases | ids |
+| DM Capable | No |
 
 **Usage**  
-`stats`
+`id (<resolvable>)`
 
 ### snowflake
 
@@ -286,6 +272,20 @@ pink, violet, yellow, white, black, red, blue, cyan, green, orange
 **Usage**  
 `snowflake <snowflake> (dc/sp)` - get snowflake information  
 If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation mode for the snowflake. With nothing given, the mode will be chosen automatically.
+
+### stats
+
+> display some stats like uptime or guilds/user count
+
+| | |
+|---|---|
+| Domain Name | sp.etc.stats |
+| Group | ETC |
+| Aliases | uptime, numbers |
+| DM Capable | Yes |
+
+**Usage**  
+`stats`
 
 ## GENERAL
 
@@ -356,47 +356,6 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ## GUILD CONFIG
 
-### prefix
-
-> set a custom prefix for your guild
-
-| | |
-|---|---|
-| Domain Name | sp.guild.config.prefix |
-| Group | GUILD CONFIG |
-| Aliases | pre, guildpre, guildprefix |
-| DM Capable | No |
-
-**Usage**  
-`prefix` - display current guilds prefix  
-`prefix <newPrefix>` - set the current guilds prefix
-
-### perms
-
-> Set the permission for specific groups on your server
-
-| | |
-|---|---|
-| Domain Name | sp.guild.config.perms |
-| Group | GUILD CONFIG |
-| Aliases | perm, permlvl, plvl |
-| DM Capable | No |
-
-**Usage**  
-`perms` - get current permission settings  
-`perms <PDNS> <RoleResolvable> (<RoleResolvable> ...)` - set permission for specific roles  
-  
-PDNS (permission domain name specifier) is used to define permissions to groups by domains. This specifier consists of two parts:  
-The allow (`+`) / disallow (`-`) part and the domain name (`sp.guilds.config.*` for example).  
-  
-For example, if you want to allow all guild moderation commands for moderators use `+sp.guild.mod.*`. If you want to disallow a role to use a specific command like `sp!ban`, you can do this by disallowing the specific domain name `-sp.guild.mod.ban`.  
-  
-Keep in mind:  
-`-` and `+` of the same domain always results in a disallow.  
-Higher level rules (like `sp.guild.config.*`) always override lower level rules (like `sp.guild.*`).  
-  
-[**Here**](https://github.com/zekroTJA/shinpuru/blob/master/docs/permissions-guide.md) you can find further information about the permission system.
-
 ### autorole
 
 > set the autorole for the current guild
@@ -412,38 +371,6 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 `autorole` - display currently set autorole  
 `autorole <roleResolvable>` - set an auto role for the current guild  
 `autorole reset` - disable autorole
-
-### modlog
-
-> set the mod log channel for a guild
-
-| | |
-|---|---|
-| Domain Name | sp.guild.config.modlog |
-| Group | GUILD CONFIG |
-| Aliases | setmodlog, modlogchan, ml |
-| DM Capable | No |
-
-**Usage**  
-`modlog` - set this channel as modlog channel  
-`modlog <chanResolvable>` - set any text channel as mod log channel  
-`modlog reset` - reset mod log channel
-
-### voicelog
-
-> set the mod log channel for a guild
-
-| | |
-|---|---|
-| Domain Name | sp.guild.config.voicelog |
-| Group | GUILD CONFIG |
-| Aliases | setvoicelog, voicelogchan, vl |
-| DM Capable | No |
-
-**Usage**  
-`voicelog` - set this channel as voicelog channel  
-`voicelog <chanResolvable>` - set any text channel as voicelog channel  
-`voicelog reset` - reset voice log channel
 
 ### joinmsg
 
@@ -481,7 +408,94 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
   
 `[user]` will be replaced with the user name and `[ment]` will be replaced with the users mention when used in message text.
 
+### modlog
+
+> set the mod log channel for a guild
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.modlog |
+| Group | GUILD CONFIG |
+| Aliases | setmodlog, modlogchan, ml |
+| DM Capable | No |
+
+**Usage**  
+`modlog` - set this channel as modlog channel  
+`modlog <chanResolvable>` - set any text channel as mod log channel  
+`modlog reset` - reset mod log channel
+
+### perms
+
+> Set the permission for specific groups on your server
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.perms |
+| Group | GUILD CONFIG |
+| Aliases | perm, permlvl, plvl |
+| DM Capable | No |
+
+**Usage**  
+`perms` - get current permission settings  
+`perms <PDNS> <RoleResolvable> (<RoleResolvable> ...)` - set permission for specific roles  
+  
+PDNS (permission domain name specifier) is used to define permissions to groups by domains. This specifier consists of two parts:  
+The allow (`+`) / disallow (`-`) part and the domain name (`sp.guilds.config.*` for example).  
+  
+For example, if you want to allow all guild moderation commands for moderators use `+sp.guild.mod.*`. If you want to disallow a role to use a specific command like `sp!ban`, you can do this by disallowing the specific domain name `-sp.guild.mod.ban`.  
+  
+Keep in mind:  
+`-` and `+` of the same domain always results in a disallow.  
+Higher level rules (like `sp.guild.config.*`) always override lower level rules (like `sp.guild.*`).  
+  
+[**Here**](https://github.com/zekroTJA/shinpuru/blob/master/docs/permissions-guide.md) you can find further information about the permission system.
+
+### prefix
+
+> set a custom prefix for your guild
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.prefix |
+| Group | GUILD CONFIG |
+| Aliases | pre, guildpre, guildprefix |
+| DM Capable | No |
+
+**Usage**  
+`prefix` - display current guilds prefix  
+`prefix <newPrefix>` - set the current guilds prefix
+
+### voicelog
+
+> set the mod log channel for a guild
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.voicelog |
+| Group | GUILD CONFIG |
+| Aliases | setvoicelog, voicelogchan, vl |
+| DM Capable | No |
+
+**Usage**  
+`voicelog` - set this channel as voicelog channel  
+`voicelog <chanResolvable>` - set any text channel as voicelog channel  
+`voicelog reset` - reset voice log channel
+
 ## MODERATION
+
+### ban
+
+> ban users with creating a report entry
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.ban |
+| Group | MODERATION |
+| Aliases | userban |
+| DM Capable | No |
+
+**Usage**  
+`ban <UserResolvable> <Reason>`
 
 ### clear
 
@@ -498,124 +512,6 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 `clear` - delete last message  
 `clear <n>` - clear an ammount of messages  
 `clear <n> <userResolvable>` - clear an ammount of messages by a specific user
-
-### mvall
-
-> move all members in your current voice channel into another one
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.mvall |
-| Group | MODERATION |
-| Aliases | mva |
-| DM Capable | No |
-
-**Usage**  
-`mvall <otherChanResolvable>`
-
-### report
-
-> report a user
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.report |
-| Group | MODERATION |
-| Aliases | rep, warn |
-| DM Capable | No |
-
-**Usage**  
-`report <userResolvable>` - list all reports of a user  
-`report <userResolvable> [<type>] <reason>` - report a user *(if type is empty, its defaultly 0 = warn)*  
-`report revoke <caseID> <reason>` - revoke a report  
-  
-**TYPES:**  
-`0` - KICK  
-`1` - BAN  
-`2` - MUTE  
-`3` - WARN  
-`4` - AD  
-Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with this bot.
-
-### kick
-
-> kick users with creating a report entry
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.kick |
-| Group | MODERATION |
-| Aliases | userkick |
-| DM Capable | No |
-
-**Usage**  
-`kick <UserResolvable> <Reason>`
-
-### ban
-
-> ban users with creating a report entry
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.ban |
-| Group | MODERATION |
-| Aliases | userban |
-| DM Capable | No |
-
-**Usage**  
-`ban <UserResolvable> <Reason>`
-
-### mute
-
-> Mute members in text channels
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.mute |
-| Group | MODERATION |
-| Aliases | m, silence, unmute, um, unsilence |
-| DM Capable | No |
-
-**Usage**  
-`mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
-`mute <userResolvable>` - mute/unmute a user  
-`mute list` - display muted users on this guild  
-`mute` - display currently set mute role
-
-### ment
-
-> toggle the mentionability of a role
-
-| | |
-|---|---|
-| Domain Name | sp.guild.mod.ment |
-| Group | MODERATION |
-| Aliases | mnt, mention, mentions |
-| DM Capable | No |
-
-**Usage**  
-`ment` - display currently mentionable roles  
-`ment <roleResolvable> (g)` - make role mentioanble until you mention the role in a message on the guild. By attaching the parameter `g`, the role will be mentionable until this command will be exeuted on the role again.
-
-### notify
-
-> get, remove or setup the notify rule
-
-| | |
-|---|---|
-| Domain Name | sp.chat.notify |
-| Group | MODERATION |
-| Aliases | n |
-| DM Capable | No |
-
-**Usage**  
-`notify setup (<roleName>)` - creates the notify role and registers it for this command  
-`notify` - get or remove the role
-
-
-**Sub Permission Rules**
-- **`sp.chat.notify.setup`** `[EXPLICIT]` - Allows setting up the notify role for this guild.
-
 
 ### ghost
 
@@ -666,4 +562,108 @@ Default message pattern:
 **Sub Permission Rules**
 - **`sp.guild.mod.inviteblock.send`** `[EXPLICIT]` - Allows sending invites even if invite block is enabled
 
+
+### kick
+
+> kick users with creating a report entry
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.kick |
+| Group | MODERATION |
+| Aliases | userkick |
+| DM Capable | No |
+
+**Usage**  
+`kick <UserResolvable> <Reason>`
+
+### ment
+
+> toggle the mentionability of a role
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.ment |
+| Group | MODERATION |
+| Aliases | mnt, mention, mentions |
+| DM Capable | No |
+
+**Usage**  
+`ment` - display currently mentionable roles  
+`ment <roleResolvable> (g)` - make role mentioanble until you mention the role in a message on the guild. By attaching the parameter `g`, the role will be mentionable until this command will be exeuted on the role again.
+
+### mute
+
+> Mute members in text channels
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.mute |
+| Group | MODERATION |
+| Aliases | m, silence, unmute, um, unsilence |
+| DM Capable | No |
+
+**Usage**  
+`mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
+`mute <userResolvable>` - mute/unmute a user  
+`mute list` - display muted users on this guild  
+`mute` - display currently set mute role
+
+### mvall
+
+> move all members in your current voice channel into another one
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.mvall |
+| Group | MODERATION |
+| Aliases | mva |
+| DM Capable | No |
+
+**Usage**  
+`mvall <otherChanResolvable>`
+
+### notify
+
+> get, remove or setup the notify rule
+
+| | |
+|---|---|
+| Domain Name | sp.chat.notify |
+| Group | MODERATION |
+| Aliases | n |
+| DM Capable | No |
+
+**Usage**  
+`notify setup (<roleName>)` - creates the notify role and registers it for this command  
+`notify` - get or remove the role
+
+
+**Sub Permission Rules**
+- **`sp.chat.notify.setup`** `[EXPLICIT]` - Allows setting up the notify role for this guild.
+
+
+### report
+
+> report a user
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.report |
+| Group | MODERATION |
+| Aliases | rep, warn |
+| DM Capable | No |
+
+**Usage**  
+`report <userResolvable>` - list all reports of a user  
+`report <userResolvable> [<type>] <reason>` - report a user *(if type is empty, its defaultly 0 = warn)*  
+`report revoke <caseID> <reason>` - revoke a report  
+  
+**TYPES:**  
+`0` - KICK  
+`1` - BAN  
+`2` - MUTE  
+`3` - WARN  
+`4` - AD  
+Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with this bot.
 
