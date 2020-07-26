@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 24 Jul 2020 07:43:54 UTC
+> Auto generated command manual | Sun, 26 Jul 2020 11:03:23 UTC
 
 # Explicit Sub Commands
 
@@ -28,6 +28,7 @@ The commands below have sub command permissions which must be set explicitly and
 ## CHAT
 - [chanstats](#chanstats)
 - [exec](#exec)
+- [karma](#karma)
 - [quote](#quote)
 - [say](#say)
 - [tag](#tag)
@@ -108,6 +109,20 @@ The commands below have sub command permissions which must be set explicitly and
 `exec reset` - disable and delete token from database  
 
 
+### karma
+
+> Display users karma count or the guilds karma scoreboard.
+
+| | |
+|---|---|
+| Domain Name | sp.chat.karma |
+| Group | CHAT |
+| Aliases | scoreboard |
+| DM Capable | No |
+
+**Usage**  
+`karma` - Display karma scoreboard
+
 ### quote
 
 > quote a message from any chat
@@ -148,7 +163,7 @@ The commands below have sub command permissions which must be set explicitly and
 	title  
 ```  
 **Colors:**  
-pink, cyan, orange, white, black, red, violet, blue, green, yellow
+orange, black, red, violet, blue, cyan, green, yellow, white, pink
 
 ### tag
 
