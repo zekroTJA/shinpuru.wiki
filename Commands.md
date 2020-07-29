@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 27 Jul 2020 22:20:35 UTC
+> Auto generated command manual | Wed, 29 Jul 2020 07:54:51 UTC
 
 # Explicit Sub Commands
 
@@ -154,16 +154,19 @@ The commands below have sub command permissions which must be set explicitly and
 **Flags:**   
 ```  
 -c string  
-	color (default "orange")  
+      color (default "orange")  
+-e string  
+      Message Link or [ChannelID/]MessageID of the message to be edited  
 -f string  
-	footer  
--raw string  
-	raw embed from json (see https://discord.com/developers/docs/resources/channel#embed-object)  
+      footer  
+-raw  
+      parses following content as raw embed from json (see https://discord.com/developers/docs/resources/channel#embed-object)  
 -t string  
-	title  
+      title  
+  
 ```  
 **Colors:**  
-green, white, black, violet, pink, blue, cyan, yellow, orange, red
+yellow, orange, white, black, red, pink, green, violet, blue, cyan
 
 ### tag
 
