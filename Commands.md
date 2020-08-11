@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 11 Aug 2020 09:53:13 UTC
+> Auto generated command manual | Tue, 11 Aug 2020 13:10:25 UTC
 
 # Explicit Sub Commands
 
@@ -54,6 +54,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ## GUILD CONFIG
 - [autorole](#autorole)
+- [color](#color)
 - [joinmsg](#joinmsg)
 - [leavemsg](#leavemsg)
 - [modlog](#modlog)
@@ -166,7 +167,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-red, pink, blue, cyan, yellow, orange, white, black, violet, green
+white, red, blue, cyan, green, orange, pink, violet, yellow, black
 
 ### tag
 
@@ -389,6 +390,21 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 `autorole` - display currently set autorole  
 `autorole <roleResolvable>` - set an auto role for the current guild  
 `autorole reset` - disable autorole
+
+### color
+
+> toggle color reactions enable or disable
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.color |
+| Group | GUILD CONFIG |
+| Aliases | clr, colorreaction |
+| DM Capable | No |
+
+**Usage**  
+`color` - toggle enable or disable  
+`color (enable|disable)` - set enabled or disabled
 
 ### joinmsg
 
