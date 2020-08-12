@@ -96,6 +96,8 @@ A Discord Guild Member object.
 | `avatar_url` | `string` | Public url of the avatar image file. |
 | `created_at` | `timestamp` | Timestamp of user account creation. |
 | `dominance` | `int` | The permission dominance of the member:<br>`1` - Guild Admin<br>`2` - Guild Owner<br>`3` - Bot Owner |
+| `karma` | `int` | `Karma points for the member on the specified guild.` |
+| `karma_total` | `int` | `Sum of all karma points across all guilds.` | 
 
 Example: 
 ```json
@@ -119,7 +121,9 @@ Example:
   "premium_since": "2020-04-15T09:24:24.174000+00:00",
   "avatar_url": "https://cdn.discordapp.com/avatars/221905671296253953/a_752a15d01e68fb5f6f6ec83400461a6a.gif",
   "created_at": "2016-09-04T08:38:26.976834845Z",
-  "dominance": 1
+  "dominance": 1,
+  "karma": 189,
+  "karma_total": 784
 }
 ```
 
@@ -1366,6 +1370,53 @@ Toggle guild invite block enable.
 }
 ```
 
+### Get Guild Karma Scoreboard
+
+> ### `GET /api/guilds/:guildid/scoreboard`
+
+Returns a list of members sorted decremented by their karma value on the specified guild.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `limit` | `number` | The maximum ammount of scoreboard entries to return. |
+
+```json
+{
+  "n": 1,
+  "data": [
+    {
+      "member": {
+        "guild_id": "526196711962705925",
+        "joined_at": "2020-07-22T10:52:36.424682+00:00",
+        "nick": "",
+        "deaf": false,
+        "mute": false,
+        "user": {
+          "id": "661175627105173514",
+          "email": "",
+          "username": "0x7a656b726f",
+          "avatar": "36c7f473d55f7cf8ff39675bed5c8ebb",
+          "locale": "",
+          "discriminator": "7375",
+          "token": "",
+          "verified": false,
+          "mfa_enabled": false,
+          "bot": false
+        },
+        "roles": [],
+        "premium_since": "",
+        "avatar_url": "https://cdn.discordapp.com/avatars/661175627105173514/36c7f473d55f7cf8ff39675bed5c8ebb.png",
+        "created_at": "2019-12-30T13:22:10.706953551+01:00",
+        "dominance": 0,
+        "karma": 0,
+        "karma_total": 0
+      },
+      "value": 126
+    }
+  ]
+}
+```
+
 ### Get Report
 
 > ### `GET /api/reports/:caseid`
@@ -1385,6 +1436,31 @@ Returns information about a report by case ID.
   "attachment_url": "https://sp-canary.zekro.de/imagestore/6678266279931420672.png",
   "type_name": "BAN",
   "created": "2020-07-03T09:29:57Z"
+}
+```
+
+### Revoke Report
+
+> ### `POST /api/reports/:caseid/revoke`
+
+Revoke a report.
+
+**Required Permissions**
+
+- `sp.guild.mod.report`
+
+**Body Parameters**
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `reason` | `string` | The report revokation reason. |
+
+**Example Response**
+
+```json
+{
+  "code": 200,
+  "message": "ok"
 }
 ```
 
@@ -1584,4 +1660,51 @@ Deletes the generated API token for the authenticated user and makes it invalid.
   "code": 200,
   "message": "ok"
 }
+```
+
+
+## Imagestore
+
+shinpuru exposes an endpoint exposing images saved in the imagestore. These image resources 
+are publicly available without authentication to embed the images in Discord message embeds.
+
+This is the endpoint to access images from the imagestore:
+
+```
+GET /imagestore/:imgid
+```
+
+`imgid` is the snowflake ID of the image.
+
+
+## Utility API
+
+shinpuru also exposes a utility API which is also accessable without authentication. These
+endpoints are general purpose utilities.
+
+### Color Image Generator
+
+Generates a PNG image with the passed `hexcode` HEX RGBA color.
+
+> ### `GET /api/util/color/:hexcode`
+
+**Query Parameters**
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `size?` | `int/string` | Image size. This value can either be one or two dimensional:<br>- `?size=64` → 64x64 px<br>- `?size=128x64` → 128x64 px |
+
+**Example Response**
+
+```
+HTTP/1.1 200 OK
+Date: Wed, 12 Aug 2020 09:08:48 GMT
+Content-Type: image/png
+Content-Length: 161
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Cache-Control: public, max-age=31536000, immutable
+Etag: "cb75bd95eeb110119df52872d583e827d349607f"
+
+{ img data }
 ```
