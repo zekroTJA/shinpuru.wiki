@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 12 Aug 2020 09:28:30 UTC
+> Auto generated command manual | Wed, 12 Aug 2020 09:35:17 UTC
 
 # Explicit Sub Commands
 
@@ -80,7 +80,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ### chanstats
 
-> get channel contribution statistics
+> Get channel contribution statistics.
 
 | | |
 |---|---|
@@ -96,7 +96,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ### exec
 
-> setup code execution of code embeds
+> Setup code execution of code embeds.
 
 | | |
 |---|---|
@@ -126,7 +126,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ### quote
 
-> quote a message from any chat
+> Quote a message from any chat.
 
 | | |
 |---|---|
@@ -140,7 +140,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ### say
 
-> send an embeded message with the bot
+> Send an embeded message with the bot.
 
 | | |
 |---|---|
@@ -167,11 +167,11 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-black, red, violet, blue, green, white, pink, cyan, yellow, orange
+black, pink, violet, green, white, orange, red, blue, cyan, yellow
 
 ### tag
 
-> set texts as tags which can be fastly re-posted later
+> Set texts as tags which can be fastly re-posted later.
 
 | | |
 |---|---|
@@ -197,7 +197,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### twitch
 
-> Get notifications in channels when someone goes live on twitch
+> Get notifications in channels when someone goes live on Twitch.
 
 | | |
 |---|---|
@@ -213,7 +213,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### user
 
-> Get information about a user
+> Get information about a user.
 
 | | |
 |---|---|
@@ -227,7 +227,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### vote
 
-> create and manage polls
+> Create and manage polls.
 
 | | |
 |---|---|
@@ -251,7 +251,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### bug
 
-> Get information how to submit a bug report or feature request
+> Get information how to submit a bug report or feature request.
 
 | | |
 |---|---|
@@ -265,7 +265,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### id
 
-> Get the discord ID(s) by resolvable
+> Get the discord ID(s) by resolvable.
 
 | | |
 |---|---|
@@ -279,7 +279,7 @@ black, red, violet, blue, green, white, pink, cyan, yellow, orange
 
 ### snowflake
 
-> Calculate information about a Discord or Shinpuru snowflake
+> Calculate information about a Discord or Shinpuru snowflake.
 
 | | |
 |---|---|
@@ -294,7 +294,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### stats
 
-> display some stats like uptime or guilds/user count
+> Display some stats like uptime or guilds/user count.
 
 | | |
 |---|---|
@@ -310,7 +310,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### help
 
-> display list of command or get help for a specific command
+> Display list of command or get help for a specific command.
 
 | | |
 |---|---|
@@ -325,7 +325,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### info
 
-> display some information about this bot
+> Display some information about this bot.
 
 | | |
 |---|---|
@@ -341,7 +341,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### game
 
-> set the presence of the bot
+> Set the presence of the bot.
 
 | | |
 |---|---|
@@ -358,7 +358,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### backup
 
-> enable, disable and manage guild backups
+> Enable, disable and manage guild backups.
 
 | | |
 |---|---|
@@ -377,7 +377,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### autorole
 
-> set the autorole for the current guild
+> Set the autorole for the current guild.
 
 | | |
 |---|---|
@@ -393,7 +393,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### color
 
-> toggle color reactions enable or disable
+> Toggle color reactions enable or disable.
 
 | | |
 |---|---|
@@ -444,7 +444,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### modlog
 
-> set the mod log channel for a guild
+> Set the mod log channel for a guild.
 
 | | |
 |---|---|
@@ -460,7 +460,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 ### perms
 
-> Set the permission for specific groups on your server
+> Set the permission for specific groups on your server.
 
 | | |
 |---|---|
@@ -486,7 +486,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 ### prefix
 
-> set a custom prefix for your guild
+> Set a custom prefix for your guild.
 
 | | |
 |---|---|
@@ -501,7 +501,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 ### voicelog
 
-> set the mod log channel for a guild
+> Set the mod log channel for a guild.
 
 | | |
 |---|---|
@@ -519,7 +519,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 ### ban
 
-> ban users with creating a report entry
+> Ban users with creating a report entry.
 
 | | |
 |---|---|
@@ -533,7 +533,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 ### clear
 
-> clear messages in a channel
+> Clear messages in a channel.
 
 | | |
 |---|---|
@@ -549,7 +549,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 ### ghost
 
-> Send a message when someone ghost pinged a member
+> Send a message when someone ghost pinged a member.
 
 | | |
 |---|---|
@@ -579,7 +579,7 @@ Default message pattern:
 
 ### inv
 
-> manage Discord invite blocking in chat
+> Manage Discord invite blocking in chat.
 
 | | |
 |---|---|
@@ -599,7 +599,7 @@ Default message pattern:
 
 ### kick
 
-> kick users with creating a report entry
+> Kick users with creating a report entry.
 
 | | |
 |---|---|
@@ -613,7 +613,7 @@ Default message pattern:
 
 ### ment
 
-> toggle the mentionability of a role
+> Toggle the mentionability of a role.
 
 | | |
 |---|---|
@@ -628,7 +628,7 @@ Default message pattern:
 
 ### mute
 
-> Mute members in text channels
+> Mute members in text channels.
 
 | | |
 |---|---|
@@ -645,7 +645,7 @@ Default message pattern:
 
 ### mvall
 
-> move all members in your current voice channel into another one
+> Move all members in your current voice channel into another one.
 
 | | |
 |---|---|
@@ -659,7 +659,7 @@ Default message pattern:
 
 ### notify
 
-> get, remove or setup the notify rule
+> Get, remove or setup the notify rule.
 
 | | |
 |---|---|
@@ -679,7 +679,7 @@ Default message pattern:
 
 ### report
 
-> report a user
+> Report a user.
 
 | | |
 |---|---|
