@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 16 Sep 2020 16:39:50 UTC
+> Auto generated command manual | Sun, 04 Oct 2020 21:23:41 UTC
 
 # Explicit Sub Commands
 
@@ -68,6 +68,7 @@ The commands below have sub command permissions which must be set explicitly and
 - [ghost](#ghost)
 - [inv](#inv)
 - [kick](#kick)
+- [lock](#lock)
 - [ment](#ment)
 - [mute](#mute)
 - [mvall](#mvall)
@@ -167,7 +168,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-blue, green, yellow, white, black, red, pink, violet, cyan, orange
+red, cyan, yellow, white, pink, violet, blue, green, orange, black
 
 ### tag
 
@@ -610,6 +611,21 @@ Default message pattern:
 
 **Usage**  
 `kick <UserResolvable> <Reason>`
+
+### lock
+
+> Locks the channel so that no one can write there anymore until unlocked.
+
+| | |
+|---|---|
+| Domain Name | sp.guild.mod.lock |
+| Group | MODERATION |
+| Aliases | unlock, lockchan, unlockchan, readonly, ro, chatlock |
+| DM Capable | No |
+
+**Usage**  
+`lock (<channelResolvable>)` - locks or unlocks either the current or the passed channel  
+
 
 ### ment
 
