@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 24 Oct 2020 12:07:03 UTC
+> Auto generated command manual | Sat, 24 Oct 2020 12:32:06 UTC
 
 # Explicit Sub Commands
 
@@ -141,7 +141,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ### say
 
-> Send an embeded message with the bot.
+> Send an embedded message with the bot.
 
 | | |
 |---|---|
@@ -168,7 +168,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-pink, violet, cyan, green, orange, black, red, blue, yellow, white
+orange, black, red, blue, green, yellow, pink, violet, cyan, white
 
 ### tag
 
