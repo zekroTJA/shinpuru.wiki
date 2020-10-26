@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 26 Oct 2020 13:40:56 UTC
+> Auto generated command manual | Mon, 26 Oct 2020 21:47:19 UTC
 
 # Explicit Sub Commands
 
@@ -119,7 +119,7 @@ The commands below have sub command permissions which must be set explicitly and
 |---|---|
 | Domain Name | sp.chat.karma |
 | Group | CHAT |
-| Aliases | scoreboard |
+| Aliases | scoreboard, leaderboard, lb, sb, top |
 | DM Capable | No |
 
 **Usage**  
@@ -168,7 +168,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-cyan, green, yellow, orange, white, black, red, violet, blue, pink
+white, black, violet, cyan, green, yellow, orange, red, pink, blue
 
 ### tag
 
