@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 26 Oct 2020 21:47:19 UTC
+> Auto generated command manual | Tue, 27 Oct 2020 09:03:47 UTC
 
 # Explicit Sub Commands
 
@@ -123,7 +123,9 @@ The commands below have sub command permissions which must be set explicitly and
 | DM Capable | No |
 
 **Usage**  
-`karma` - Display karma scoreboard
+`karma` - Display karma scoreboard  
+`karma <userResolvable>` - Display karma count of this user  
+
 
 ### quote
 
@@ -168,7 +170,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-white, black, violet, cyan, green, yellow, orange, red, pink, blue
+red, violet, blue, cyan, green, yellow, black, pink, orange, white
 
 ### tag
 
