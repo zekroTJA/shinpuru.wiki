@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://zekro.de/src/shinpuru_avi_circle.png" height="200" />
+    <img src="https://raw.githubusercontent.com/zekroTJA/shinpuru/master/.media/rendered/sp-banner-slim.png" height="200" />
     <h1>~ シンプル ~</h1>
     <strong>
         A simple multi purpose discord bot written in Go (discord.go)<br>
