@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 06 Nov 2020 18:08:02 UTC
+> Auto generated command manual | Sat, 07 Nov 2020 10:39:47 UTC
 
 # Explicit Sub Commands
 
@@ -109,6 +109,7 @@ The commands below have sub command permissions which must be set explicitly and
 **Usage**  
 `exec setup` - enter jdoodle setup  
 `exec reset` - disable and delete token from database  
+`exec check` - retrurns the number of tokens consumed this day  
 
 
 ### karma
@@ -170,7 +171,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-cyan, violet, blue, green, yellow, orange, white, black, red, pink
+white, violet, blue, cyan, green, yellow, orange, red, pink, black
 
 ### tag
 
