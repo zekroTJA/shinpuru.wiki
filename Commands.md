@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 05 Jan 2021 18:05:17 UTC
+> Auto generated command manual | Tue, 05 Jan 2021 23:37:55 UTC
 
 # Explicit Sub Commands
 
@@ -28,6 +28,7 @@ The commands below have sub command permissions which must be set explicitly and
 ## CHAT
 - [chanstats](#chanstats)
 - [exec](#exec)
+- [guild](#guild)
 - [karma](#karma)
 - [quote](#quote)
 - [say](#say)
@@ -112,6 +113,20 @@ The commands below have sub command permissions which must be set explicitly and
 `exec check` - retrurns the number of tokens consumed this day  
 
 
+### guild
+
+> Outputs info about the current guild.
+
+| | |
+|---|---|
+| Domain Name | sp.chat.guild |
+| Group | CHAT |
+| Aliases | guildinfo, g, gi |
+| DM Capable | No |
+
+**Usage**  
+`guild` - Prints guild info
+
 ### karma
 
 > Display users karma count or the guilds karma scoreboard.
@@ -171,7 +186,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-yellow, white, pink, blue, cyan, green, red, violet, orange, black
+red, pink, green, yellow, white, violet, blue, cyan, orange, black
 
 ### tag
 
