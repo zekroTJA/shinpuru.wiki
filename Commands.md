@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 10 Jan 2021 15:51:55 UTC
+> Auto generated command manual | Tue, 12 Jan 2021 10:04:22 UTC
 
 # Explicit Sub Commands
 
@@ -186,7 +186,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-red, pink, blue, orange, black, violet, cyan, green, yellow, white
+orange, red, pink, violet, blue, green, cyan, yellow, white, black
 
 ### tag
 
@@ -733,5 +733,5 @@ Default message pattern:
 `2` - MUTE  
 `3` - WARN  
 `4` - AD  
-Types `BAN`, `KICK` and `MUTE` are reserved for bands and kicks executed with this bot.
+Types `BAN`, `KICK` and `MUTE` are reserved for bans and kicks executed with this bot.
 
