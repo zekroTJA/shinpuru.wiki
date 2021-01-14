@@ -946,26 +946,6 @@ Returns a full list of all rule domains which are allowed for the specified user
 }
 ```
 
-### Get Guild Member Permissions
-
-> ### `GET /api/guilds/:guildid/:memberid/permissions`
-
-Returns the calculated permissions rules array of the specified user on the specified guild.
-
-**Example Response**
-
-```json
-{
-  "permissions": [
-    "+sp.guild.config.*",
-    "+sp.*",
-    "+sp.guild.*",
-    "+sp.etc.*",
-    "+sp.chat.*"
-  ]
-}
-```
-
 ### Get Guild Reports
 
 > ### `GET /api/guilds/:guildid/reports`
