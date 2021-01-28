@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 28 Jan 2021 19:57:45 UTC
+> Auto generated command manual | Thu, 28 Jan 2021 23:15:09 UTC
 
 # Explicit Sub Commands
 
@@ -12,6 +12,9 @@ The commands below have sub command permissions which must be set explicitly and
 
 - **`sp.chat.notify.setup`** - Allows setting up the notify role for this guild.
 
+**exec**
+
+
 **inv**
 
 - **`sp.guild.mod.inviteblock.send`** - Allows sending invites even if invite block is enabled
@@ -21,6 +24,9 @@ The commands below have sub command permissions which must be set explicitly and
 - **`sp.chat.tag.create`** - Allows creating tags
 - **`sp.chat.tag.edit`** - Allows editing tags (of every user)
 - **`sp.chat.tag.delete`** - Allows deleting tags (of every user)
+
+**color**
+
 
 
 # Command List
@@ -113,6 +119,11 @@ The commands below have sub command permissions which must be set explicitly and
 `exec check` - retrurns the number of tokens consumed this day  
 
 
+
+**Sub Permission Rules**
+- **`sp.chat.exec.exec`** - Allows activating a code execution in chat via reaction
+
+
 ### guild
 
 > Outputs info about the current guild.
@@ -186,7 +197,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-violet, green, orange, white, black, red, pink, blue, cyan, yellow
+violet, blue, cyan, green, red, pink, yellow, orange, white, black
 
 ### tag
 
@@ -424,6 +435,11 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 **Usage**  
 `color` - toggle enable or disable  
 `color (enable|disable)` - set enabled or disabled
+
+
+**Sub Permission Rules**
+- **`sp.chat.colorreactions`** - Allows executing color reactions in chat by reaction
+
 
 ### joinmsg
 
