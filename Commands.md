@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 03 Mar 2021 18:44:49 UTC
+> Auto generated command manual | Wed, 03 Mar 2021 23:23:57 UTC
 
 # Explicit Sub Commands
 
@@ -46,6 +46,7 @@ The commands below have sub command permissions which must be set explicitly and
 ## ETC
 - [bug](#bug)
 - [id](#id)
+- [login](#login)
 - [snowflake](#snowflake)
 - [stats](#stats)
 
@@ -197,7 +198,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-orange, red, pink, blue, yellow, black, violet, cyan, green, white
+blue, yellow, white, black, red, pink, violet, cyan, green, orange
 
 ### tag
 
@@ -306,6 +307,20 @@ orange, red, pink, blue, yellow, black, violet, cyan, green, white
 
 **Usage**  
 `id (<resolvable>)`
+
+### login
+
+> Get a link via DM to log into the shinpuru web interface.
+
+| | |
+|---|---|
+| Domain Name | sp.etc.login |
+| Group | ETC |
+| Aliases | weblogin, token |
+| DM Capable | Yes |
+
+**Usage**  
+`login`
 
 ### snowflake
 
