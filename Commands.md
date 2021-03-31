@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 19 Mar 2021 17:23:53 UTC
+> Auto generated command manual | Wed, 31 Mar 2021 13:17:44 UTC
 
 # Explicit Sub Commands
 
@@ -198,7 +198,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-red, violet, blue, green, orange, black, pink, cyan, yellow, white
+blue, yellow, orange, black, red, pink, green, white, violet, cyan
 
 ### tag
 
@@ -563,7 +563,10 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 **Usage**  
 `voicelog` - set this channel as voicelog channel  
 `voicelog <chanResolvable>` - set any text channel as voicelog channel  
-`voicelog reset` - reset voice log channel
+`voicelog reset` - reset voice log channel  
+`voicelog ignore <chanResolvable>` - add voice channel to ignore list  
+`voicelog unignore <chanResolvable> - removes a voice channel from the ignore list  
+``voicelog ignorelist` - display ignored voice channels
 
 ## MODERATION
 
