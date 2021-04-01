@@ -1,12 +1,12 @@
-You can use the provided pre-built Docker images provided by [**Docker Hub**](https://hub.docker.com/r/zekro/shinpuru).
+Pre-built Docker images can be found on [Dockerhub](https://hub.docker.com/r/zekro/shinpuru).
+- **`zekro/shinpuru:latest`**  
+  *Mainline image containing the latest stable release.*
+- **`zekro/shinpuru:canary`**  
+  *Latest beta build from the dev branch.*
+- **`zekro/shinpuru:<version>`**  
+  *Containing the build of the specified release tag, i.e. '1.9.1'.*
 
-<a href="https://hub.docker.com/r/zekro/shinpuru"><img alt="Docker Cloud Automated build" src="https://img.shields.io/docker/cloud/automated/zekro/shinpuru.svg?color=cyan&logo=docker&logoColor=cyan&style=for-the-badge"></a>
+It is recommended to use [docker-compose](https://docs.docker.com/compose/) to set up the runtime environment of shinpuru including `mysql`, `minio`, `redis` and - of course - `shinpuru`. `traefik` is used as reverse proxy to access the shinpuru web interface through. If you have a reverse proxy set up already, you can of course use this instead of traefik. Additionally, it contains `prometheus` and `grafana` for monitoring, which is also optional.
 
-# Setup
-
-Download the image you want using the following command:
-```
-# docker pull zekro/shinpuru:latest
-```
-
-It is highly recommendet to use the provided [docker-compose configuration](https://github.com/zekroTJA/shinpuru/blob/master/docker-compose.yml) as base of your server environment. This config provides all services needed to run shinpuru.
+Here you can find the latest recommended `docker-compose.yml`:  
+**https://github.com/zekroTJA/shinpuru/blob/master/docker-compose.yml**
