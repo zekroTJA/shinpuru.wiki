@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 03 Apr 2021 14:13:35 UTC
+> Auto generated command manual | Sat, 03 Apr 2021 14:20:35 UTC
 
 # Explicit Sub Commands
 
@@ -68,6 +68,7 @@ The commands below have sub command permissions which must be set explicitly and
 - [modlog](#modlog)
 - [perms](#perms)
 - [prefix](#prefix)
+- [starboard](#starboard)
 - [voicelog](#voicelog)
 
 ## MODERATION
@@ -198,7 +199,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-blue, yellow, white, violet, pink, cyan, green, orange, black, red
+blue, cyan, yellow, orange, black, red, pink, violet, green, white
 
 ### tag
 
@@ -548,6 +549,23 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 **Usage**  
 `prefix` - display current guilds prefix  
 `prefix <newPrefix>` - set the current guilds prefix
+
+### starboard
+
+> Set guild starboard settings.
+
+| | |
+|---|---|
+| Domain Name | sp.guild.config.stats |
+| Group | GUILD CONFIG |
+| Aliases | star, stb |
+| DM Capable | No |
+
+**Usage**  
+`starboard channel (<channelResolvable>)` - define a starboard channel  
+`starboard threshold <inr>` - define a threshold for reaction count  
+`starboard emote <emoteName>` - define an emote to be used as starboard reaction  
+`starboard disable` - disable starboard
 
 ### voicelog
 
