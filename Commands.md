@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 05 Apr 2021 09:19:51 UTC
+> Auto generated command manual | Mon, 05 Apr 2021 09:47:52 UTC
 
 # Explicit Sub Commands
 
@@ -199,7 +199,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-violet, cyan, green, yellow, orange, black, red, pink, blue, white
+violet, cyan, green, yellow, orange, red, pink, black, blue, white
 
 ### tag
 
@@ -563,8 +563,9 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 **Usage**  
 `starboard channel (<channelResolvable>)` - define a starboard channel  
-`starboard threshold <inr>` - define a threshold for reaction count  
+`starboard threshold <int>` - define a threshold for reaction count  
 `starboard emote <emoteName>` - define an emote to be used as starboard reaction  
+`starboard karma <int>` - define the amount of karma gained  
 `starboard disable` - disable starboard
 
 ### voicelog
