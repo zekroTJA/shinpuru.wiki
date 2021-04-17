@@ -1,4 +1,4 @@
-> Auto generated command manual | Sat, 17 Apr 2021 11:44:10 UTC
+> Auto generated command manual | Sat, 17 Apr 2021 11:57:29 UTC
 
 # Explicit Sub Commands
 
@@ -199,7 +199,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-violet, blue, cyan, green, yellow, orange, white, red, black, pink
+cyan, green, white, black, red, pink, blue, violet, yellow, orange
 
 ### tag
 
