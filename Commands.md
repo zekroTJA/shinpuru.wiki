@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 08 Jul 2021 11:34:58 UTC
+> Auto generated command manual | Thu, 08 Jul 2021 13:17:07 UTC
 
 # Explicit Sub Commands
 
@@ -56,6 +56,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 ## GLOBAL ADMIN
 - [game](#game)
+- [maintenance](#maintenance)
 
 ## GUILD ADMIN
 - [backup](#backup)
@@ -199,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-pink, blue, yellow, black, red, violet, cyan, green, orange, white
+violet, cyan, red, blue, green, yellow, orange, white, black, pink
 
 ### tag
 
@@ -399,6 +400,22 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 **Usage**  
 `game msg <displayMessage>` - set the presence game text  
 `game status <online|dnd|idle>` - set the status
+
+### maintenance
+
+> Maintenance utilities.
+
+| | |
+|---|---|
+| Domain Name | sp.maintenance |
+| Group | GLOBAL ADMIN |
+| Aliases | maintain, service, mtn |
+| DM Capable | Yes |
+
+**Usage**  
+`mtn flush-state (<subKey> (<subKey> (...)))` - Flush dgrs state.  
+`mtn kill (<exit Code>)` - Kill the bot process  
+`mtn reconnect` - Reconnects the Discord session
 
 ## GUILD ADMIN
 
