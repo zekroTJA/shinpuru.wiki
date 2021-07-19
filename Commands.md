@@ -1,4 +1,4 @@
-> Auto generated command manual | Mon, 19 Jul 2021 15:09:19 UTC
+> Auto generated command manual | Mon, 19 Jul 2021 15:10:44 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-yellow, orange, violet, cyan, blue, green, white, black, red, pink
+yellow, orange, red, pink, violet, blue, cyan, green, white, black
 
 ### tag
 
@@ -618,7 +618,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 | DM Capable | No |
 
 **Usage**  
-`ban <UserResolvable> <Reason>`
+`ban <UserResolvable> <Reason> (<timeout duration>)`
 
 ### clear
 
@@ -743,7 +743,7 @@ Default message pattern:
 
 **Usage**  
 `mute setup (<roleResolvable>)` - creates (or uses given) mute role and sets this role in every channel as muted  
-`mute <userResolvable>` - mute/unmute a user  
+`mute <userResolvable> (<timeout duration>)` - mute/unmute a user  
 `mute list` - display muted users on this guild  
 `mute` - display currently set mute role
 
