@@ -1,4 +1,4 @@
-> Auto generated command manual | Sun, 25 Jul 2021 07:11:35 UTC
+> Auto generated command manual | Sun, 25 Jul 2021 08:27:54 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-black, violet, blue, white, green, yellow, orange, red, pink, cyan
+yellow, blue, cyan, green, orange, white, red, pink, violet, black
 
 ### tag
 
@@ -634,7 +634,8 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 **Usage**  
 `clear` - delete last message  
 `clear <n>` - clear an ammount of messages  
-`clear <n> <userResolvable>` - clear an ammount of messages by a specific user
+`clear <n> <userResolvable>` - clear an ammount of messages by a specific user  
+`clear selected` - Removes either messages selected with ❌ emote by you or all messages to the 🔻 emote by you
 
 ### ghost
 
