@@ -1,4 +1,4 @@
-> Auto generated command manual | Fri, 30 Jul 2021 14:23:52 UTC
+> Auto generated command manual | Fri, 30 Jul 2021 15:42:33 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-white, black, red, blue, cyan, yellow, orange, pink, violet, green
+yellow, white, red, violet, blue, orange, black, pink, cyan, green
 
 ### tag
 
@@ -446,12 +446,12 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 |---|---|
 | Domain Name | sp.guild.config.autorole |
 | Group | GUILD CONFIG |
-| Aliases | arole |
+| Aliases | autoroles, arole, aroles |
 | DM Capable | No |
 
 **Usage**  
-`autorole` - display currently set autorole  
-`autorole <roleResolvable>` - set an auto role for the current guild  
+`autorole` - display currently set autorole(s)  
+`autorole <roleResolvable> (<roleResolvable> (<roleResolvable> (...)))` - set an auto role for the current guild  
 `autorole reset` - disable autorole
 
 ### color
