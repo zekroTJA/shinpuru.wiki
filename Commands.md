@@ -1,4 +1,4 @@
-> Auto generated command manual | Thu, 09 Sep 2021 07:47:16 UTC
+> Auto generated command manual | Sat, 25 Sep 2021 10:11:39 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-pink, violet, blue, cyan, green, orange, white, red, yellow, black
+red, pink, violet, blue, cyan, green, yellow, orange, white, black
 
 ### tag
 
@@ -266,7 +266,7 @@ pink, violet, blue, cyan, green, orange, white, red, yellow, black
 |---|---|
 | Domain Name | sp.chat.vote |
 | Group | CHAT |
-| Aliases | poll |
+| Aliases | poll, v |
 | DM Capable | No |
 
 **Usage**  
