@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 12 Oct 2021 09:38:21 UTC
+> Auto generated command manual | Tue, 12 Oct 2021 11:19:52 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-yellow, pink, violet, blue, orange, white, black, red, cyan, green
+blue, orange, white, black, red, pink, violet, cyan, green, yellow
 
 ### tag
 
@@ -573,7 +573,7 @@ Higher level rules (like `sp.guild.config.*`) always override lower level rules 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.stats |
+| Domain Name | sp.guild.config.starboard |
 | Group | GUILD CONFIG |
 | Aliases | star, stb |
 | DM Capable | No |
