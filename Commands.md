@@ -1,4 +1,4 @@
-> Auto generated command manual | Tue, 12 Oct 2021 13:23:24 UTC
+> Auto generated command manual | Wed, 13 Oct 2021 06:40:22 UTC
 
 # Explicit Sub Commands
 
@@ -111,7 +111,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 | | |
 |---|---|
-| Domain Name | sp.chat.exec |
+| Domain Name | sp.guild.config.exec |
 | Group | CHAT |
 | Aliases | ex, execute, jdoodle |
 | DM Capable | No |
@@ -124,7 +124,7 @@ The commands below have sub command permissions which must be set explicitly and
 
 
 **Sub Permission Rules**
-- **`sp.chat.exec.exec`** - Allows activating a code execution in chat via reaction
+- **`sp.guild.config.exec.exec`** - Allows activating a code execution in chat via reaction
 
 
 ### guild
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-violet, cyan, yellow, orange, white, red, pink, black, blue, green
+violet, cyan, green, orange, white, black, red, pink, blue, yellow
 
 ### tag
 
@@ -480,7 +480,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.joinmsg |
+| Domain Name | sp.guild.config.announcements |
 | Group | GUILD CONFIG |
 | Aliases | joinmessage |
 | DM Capable | No |
@@ -498,7 +498,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 | | |
 |---|---|
-| Domain Name | sp.guild.config.leavemsg |
+| Domain Name | sp.guild.config.announcements |
 | Group | GUILD CONFIG |
 | Aliases | leavemessage |
 | DM Capable | No |
