@@ -1,4 +1,4 @@
-> Auto generated command manual | Wed, 13 Oct 2021 11:37:03 UTC
+> Auto generated command manual | Thu, 14 Oct 2021 12:47:09 UTC
 
 # Explicit Sub Commands
 
@@ -200,7 +200,7 @@ The commands below have sub command permissions which must be set explicitly and
   
 ```  
 **Colors:**  
-black, red, cyan, yellow, orange, white, pink, violet, blue, green
+black, red, pink, white, green, yellow, orange, violet, blue, cyan
 
 ### tag
 
@@ -392,7 +392,7 @@ If you attach `dc` (Discord) or `sp` (shinpuru), you will force the calculation 
 
 | | |
 |---|---|
-| Domain Name | sp.game |
+| Domain Name | sp.presence |
 | Group | GLOBAL ADMIN |
 | Aliases | presence, botmsg |
 | DM Capable | Yes |
