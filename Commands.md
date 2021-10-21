@@ -1,303 +1,62 @@
-> Auto generated command manual | Thu, 21 Oct 2021 08:51:37 UTC
+> Auto generated command manual | Thu, 21 Oct 2021 08:57:05 UTC
 
 # Command List
 
+## GUILD CONFIG
+
+- [modlog](#modlog)
+- [colorreaction](#colorreaction)
+- [exec](#exec)
+- [starboard](#starboard)
+- [autorole](#autorole)
+- [perms](#perms)
+- [voicelog](#voicelog)
+- [announcements](#announcements)
+
+## CHAT
+
+- [user](#user)
+- [guild](#guild)
+- [say](#say)
+- [notify](#notify)
+- [twitchnotify](#twitchnotify)
+- [channelstats](#channelstats)
+- [tag](#tag)
+- [karma](#karma)
+- [vote](#vote)
+- [quote](#quote)
+
+## 
+
+- [presence](#presence)
+- [maintenance](#maintenance)
+
+## ETC
+
+- [login](#login)
+- [bug](#bug)
+- [id](#id)
+- [stats](#stats)
+- [snowflake](#snowflake)
+- [help](#help)
+- [info](#info)
+
 ## GUILD MOD
 
+- [moveall](#moveall)
+- [report](#report)
 - [clear](#clear)
 - [mute](#mute)
 - [lock](#lock)
-- [inviteblock](#inviteblock)
-- [moveall](#moveall)
-- [report](#report)
 - [ghostping](#ghostping)
+- [inviteblock](#inviteblock)
 
 ## GUILD ADMIN
 
 - [backup](#backup)
 
-## CHAT
-
-- [notify](#notify)
-- [user](#user)
-- [twitchnotify](#twitchnotify)
-- [quote](#quote)
-- [guild](#guild)
-- [vote](#vote)
-- [channelstats](#channelstats)
-- [say](#say)
-- [tag](#tag)
-- [karma](#karma)
-
-## GUILD CONFIG
-
-- [modlog](#modlog)
-- [exec](#exec)
-- [perms](#perms)
-- [voicelog](#voicelog)
-- [autorole](#autorole)
-- [announcements](#announcements)
-- [starboard](#starboard)
-- [colorreaction](#colorreaction)
-
-## ETC
-
-- [info](#info)
-- [stats](#stats)
-- [id](#id)
-- [bug](#bug)
-- [login](#login)
-- [snowflake](#snowflake)
-- [help](#help)
-
-## 
-
-- [maintenance](#maintenance)
-- [presence](#presence)
-
 # Command Details
 
-## CHAT
-
-### notify
-
-Get, remove or setup the notify role.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.notify |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.chat.notify.setup`** `[EXPLICIT]` - Allows setting up the notify role for this guild.
-
-
-#### Sub Commands
-
-##### `toggle`
-Get or remove notify role.
-
-##### `setup`
-Setup notify role.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| role | `Role` | `false` | The role to be used as notify role (will be created if not specified). |  |
-### user
-
-Get information about a user.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.profile |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| user | `User` | `true` | The user to be displayed. |  |### twitchnotify
-
-Get notifications in channels when someone goes live on Twitch.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.twitch |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Commands
-
-##### `list`
-List alöl registered notifies for the guild.
-
-##### `add`
-Add a twitch user to be watched.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| twitchname | `String` | `true` | The username of the twitch user. |  || channel | `Channel` | `false` | The channel where the notifications are sent into (defaultly current channel). |  |
-##### `remove`
-Remove a twitch user from the watch list.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| twitchname | `String` | `true` | The username of the twitch user. |  |
-### quote
-
-Quote a message from any chat.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.quote |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| id | `String` | `true` | The message ID or URL to be quoted. |  || comment | `String` | `false` | Add a comment directly to the quote. |  |### guild
-
-Displays information about the current guild.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.guild |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-### vote
-
-Create and manage votes.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.vote |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.chat.vote.close`** `[EXPLICIT]` - Allows closing votes also from other users
-
-
-#### Sub Commands
-
-##### `create`
-Create a new vote.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| body | `String` | `true` | The vote body content. |  || choises | `String` | `true` | The choises - split by `,`. |  || imageurl | `String` | `false` | An optional image URL. |  || channel | `Channel` | `false` | The channel to create the vote in (defaultly the current channel). |  || timeout | `String` | `false` | Timeout of the vote (i.e. `1h`, `30m`, ...) |  |
-##### `list`
-List currently running votes.
-
-##### `expire`
-Set the expiration of a running vote.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| id | `String` | `true` | The ID of the vote or `all` if you want to close all. |  || timeout | `String` | `true` | Timeout of the vote (i.e. `1h`, `30m`, ...) |  |
-##### `close`
-Close a running vote.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| id | `String` | `true` | The ID of the vote or `all` if you want to close all. |  || chart | `Boolean` | `false` | Display chart (default `true`). |  |
-### channelstats
-
-Get channel contribution statistics.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.chanstats |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| mode | `String` | `true` | The analysis mode. | - `messages` (`messages`)</br>- `attachments` (`attachments`)</br> || channel | `Channel` | `false` | The channel to be analyzed (defaultly current channel). |  || limit | `Integer` | `false` | The maximum amount of messages analyzed. |  |### say
-
-Send an embedded message with the bot.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.say |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Commands
-
-##### `embed`
-Send an embed message.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| message | `String` | `true` | The message content. |  || color | `Integer` | `false` | The color. | - `default` (`16761095`)</br>- `cyan` (`48340`)</br>- `red` (`13840175`)</br>- `gray` (`11583173`)</br>- `green` (`9159498`)</br>- `lime` (`9159498`)</br>- `orange` (`16485376`)</br>- `violett` (`6953882`)</br>- `yellow` (`16761095`)</br> || title | `String` | `false` | The title content. |  || footer | `String` | `false` | The footer content. |  || channel | `Channel` | `false` | The channel to send the message into (or to edit a message in). |  || editmessage | `Integer` | `false` | The ID of the message to be edited. |  |
-##### `raw`
-Send raw embed message.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| json | `String` | `true` | The raw JSON data of the embed to be sent. |  || channel | `Channel` | `false` | The channel to send the message into (or to edit a message in). |  || editmessage | `Integer` | `false` | The ID of the message to be edited. |  |
-### tag
-
-Set texts as tags which can be fastly re-posted later.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.tag |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
-- **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
-- **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
-
-
-#### Sub Commands
-
-##### `show`
-Show the content of a tag.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| name | `String` | `true` | The name of the Tag. |  |
-##### `list`
-List created tags.
-
-##### `set`
-Create or update a tag.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| name | `String` | `true` | The name of the Tag. |  || content | `String` | `true` | The content of the tag. You can use markdown as well as `\n` for line breaks. |  |
-##### `delete`
-Delete a tag.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| name | `String` | `true` | The name of the Tag. |  |
-##### `raw`
-Show a raw tag.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| name | `String` | `true` | The name of the Tag. |  |
-### karma
-
-Display users karma count or the guilds karma scoreboard.
-
-| | |
-|--|--|
-| Domain Name | sp.chat.karma |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| user | `User` | `false` | Display karma stats of a specific user. |  |
----
 ## GUILD CONFIG
 
 ### modlog
@@ -322,7 +81,27 @@ Set this or a specified channel as mod log channel.
 ##### `disable`
 Disable modlog.
 
-### exec
+### colorreaction
+
+Toggle color reactions enable or disable.
+
+| | |
+|--|--|
+| Domain Name | sp.guild.config.color |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.chat.colorreactions`** - Allows executing color reactions in chat by reaction
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| enable | `Boolean` | `false` | Set the enabled state of color reactions. |  |### exec
 
 Setup code execution of code embeds.
 
@@ -343,6 +122,59 @@ Disable code execution and remove stored credentials.
 
 ##### `check`
 Show the status of the current code execution setup.
+
+### starboard
+
+Set guild starboard settings.
+
+| | |
+|--|--|
+| Domain Name | sp.guild.config.starboard |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Commands
+
+##### `set`
+Set starboard settings.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| channel | `Channel` | `false` | The channel where the starboard messages will appear. |  || threshold | `Integer` | `false` | The minimum number of emote votes until a message gets into the starboard. |  || emote | `String` | `false` | The name or emote of the emote to be used for staring messages. |  || karma | `Integer` | `false` | The amount of karma gain when a users message gets into the starboard. |  |
+##### `disable`
+Disable the starboard.
+
+### autorole
+
+Manage guild autoroles.
+
+| | |
+|--|--|
+| Domain Name | sp.guild.config.autorole |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Commands
+
+##### `show`
+Display the currently set autorole.
+
+##### `add`
+Add a role as autorole.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| role | `Role` | `true` | The autorole to be set. |  |
+##### `remove`
+Remove a role as autorole.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| role | `Role` | `true` | The autorole to be set. |  |
+##### `purge`
+Unset all autoroles.
 
 ### perms
 
@@ -406,37 +238,6 @@ Remove a voice channel from the ignorelist.
 ##### `ignorelist`
 Show all ignored voice channels.
 
-### autorole
-
-Manage guild autoroles.
-
-| | |
-|--|--|
-| Domain Name | sp.guild.config.autorole |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Commands
-
-##### `show`
-Display the currently set autorole.
-
-##### `add`
-Add a role as autorole.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| role | `Role` | `true` | The autorole to be set. |  |
-##### `remove`
-Remove a role as autorole.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| role | `Role` | `true` | The autorole to be set. |  |
-##### `purge`
-Unset all autoroles.
-
 ### announcements
 
 Set a message which will show up when a user joins or leaves the guild.
@@ -462,72 +263,318 @@ Disable announcements.
 | Name | Type | Required | Description | Choises |
 |------|------|----------|-------------|---------|
 | type | `String` | `true` | The announcement type. | - `join` (`join`)</br>- `leave` (`leave`)</br> |
-### starboard
 
-Set guild starboard settings.
+---
+## CHAT
 
-| | |
-|--|--|
-| Domain Name | sp.guild.config.starboard |
-| Version | 1.0.0 |
-| DM Capable | false |
+### user
 
-
-#### Sub Commands
-
-##### `set`
-Set starboard settings.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| channel | `Channel` | `false` | The channel where the starboard messages will appear. |  || threshold | `Integer` | `false` | The minimum number of emote votes until a message gets into the starboard. |  || emote | `String` | `false` | The name or emote of the emote to be used for staring messages. |  || karma | `Integer` | `false` | The amount of karma gain when a users message gets into the starboard. |  |
-##### `disable`
-Disable the starboard.
-
-### colorreaction
-
-Toggle color reactions enable or disable.
+Get information about a user.
 
 | | |
 |--|--|
-| Domain Name | sp.guild.config.color |
+| Domain Name | sp.chat.profile |
 | Version | 1.0.0 |
 | DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.chat.colorreactions`** - Allows executing color reactions in chat by reaction
 
 
 #### Arguments
 
 | Name | Type | Required | Description | Choises |
 |------|------|----------|-------------|---------|
-| enable | `Boolean` | `false` | Set the enabled state of color reactions. |  |
+| user | `User` | `true` | The user to be displayed. |  |### guild
+
+Displays information about the current guild.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.guild |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+### say
+
+Send an embedded message with the bot.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.say |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Commands
+
+##### `embed`
+Send an embed message.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| message | `String` | `true` | The message content. |  || color | `Integer` | `false` | The color. | - `default` (`16761095`)</br>- `cyan` (`48340`)</br>- `red` (`13840175`)</br>- `gray` (`11583173`)</br>- `green` (`9159498`)</br>- `lime` (`9159498`)</br>- `orange` (`16485376`)</br>- `violett` (`6953882`)</br>- `yellow` (`16761095`)</br> || title | `String` | `false` | The title content. |  || footer | `String` | `false` | The footer content. |  || channel | `Channel` | `false` | The channel to send the message into (or to edit a message in). |  || editmessage | `Integer` | `false` | The ID of the message to be edited. |  |
+##### `raw`
+Send raw embed message.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| json | `String` | `true` | The raw JSON data of the embed to be sent. |  || channel | `Channel` | `false` | The channel to send the message into (or to edit a message in). |  || editmessage | `Integer` | `false` | The ID of the message to be edited. |  |
+### notify
+
+Get, remove or setup the notify role.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.notify |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.chat.notify.setup`** `[EXPLICIT]` - Allows setting up the notify role for this guild.
+
+
+#### Sub Commands
+
+##### `toggle`
+Get or remove notify role.
+
+##### `setup`
+Setup notify role.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| role | `Role` | `false` | The role to be used as notify role (will be created if not specified). |  |
+### twitchnotify
+
+Get notifications in channels when someone goes live on Twitch.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.twitch |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Commands
+
+##### `list`
+List alöl registered notifies for the guild.
+
+##### `add`
+Add a twitch user to be watched.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| twitchname | `String` | `true` | The username of the twitch user. |  || channel | `Channel` | `false` | The channel where the notifications are sent into (defaultly current channel). |  |
+##### `remove`
+Remove a twitch user from the watch list.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| twitchname | `String` | `true` | The username of the twitch user. |  |
+### channelstats
+
+Get channel contribution statistics.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.chanstats |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| mode | `String` | `true` | The analysis mode. | - `messages` (`messages`)</br>- `attachments` (`attachments`)</br> || channel | `Channel` | `false` | The channel to be analyzed (defaultly current channel). |  || limit | `Integer` | `false` | The maximum amount of messages analyzed. |  |### tag
+
+Set texts as tags which can be fastly re-posted later.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.tag |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.chat.tag.create`** `[EXPLICIT]` - Allows creating tags
+- **`sp.chat.tag.edit`** `[EXPLICIT]` - Allows editing tags (of every user)
+- **`sp.chat.tag.delete`** `[EXPLICIT]` - Allows deleting tags (of every user)
+
+
+#### Sub Commands
+
+##### `show`
+Show the content of a tag.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| name | `String` | `true` | The name of the Tag. |  |
+##### `list`
+List created tags.
+
+##### `set`
+Create or update a tag.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| name | `String` | `true` | The name of the Tag. |  || content | `String` | `true` | The content of the tag. You can use markdown as well as `\n` for line breaks. |  |
+##### `delete`
+Delete a tag.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| name | `String` | `true` | The name of the Tag. |  |
+##### `raw`
+Show a raw tag.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| name | `String` | `true` | The name of the Tag. |  |
+### karma
+
+Display users karma count or the guilds karma scoreboard.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.karma |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| user | `User` | `false` | Display karma stats of a specific user. |  |### vote
+
+Create and manage votes.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.vote |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.chat.vote.close`** `[EXPLICIT]` - Allows closing votes also from other users
+
+
+#### Sub Commands
+
+##### `create`
+Create a new vote.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| body | `String` | `true` | The vote body content. |  || choises | `String` | `true` | The choises - split by `,`. |  || imageurl | `String` | `false` | An optional image URL. |  || channel | `Channel` | `false` | The channel to create the vote in (defaultly the current channel). |  || timeout | `String` | `false` | Timeout of the vote (i.e. `1h`, `30m`, ...) |  |
+##### `list`
+List currently running votes.
+
+##### `expire`
+Set the expiration of a running vote.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| id | `String` | `true` | The ID of the vote or `all` if you want to close all. |  || timeout | `String` | `true` | Timeout of the vote (i.e. `1h`, `30m`, ...) |  |
+##### `close`
+Close a running vote.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| id | `String` | `true` | The ID of the vote or `all` if you want to close all. |  || chart | `Boolean` | `false` | Display chart (default `true`). |  |
+### quote
+
+Quote a message from any chat.
+
+| | |
+|--|--|
+| Domain Name | sp.chat.quote |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| id | `String` | `true` | The message ID or URL to be quoted. |  || comment | `String` | `false` | Add a comment directly to the quote. |  |
+---
+## 
+
+### presence
+
+Get information how to submit a bug report or feature request.
+
+| | |
+|--|--|
+| Domain Name | sp.presence |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| message | `String` | `false` | The presence message. |  || status | `String` | `false` | The presence status. | - `online` (`online`)</br>- `idle` (`idle`)</br>- `dnd` (`dnd`)</br>- `invisible` (`invisible`)</br> |### maintenance
+
+Maintenance utilities.
+
+| | |
+|--|--|
+| Domain Name | sp.maintenance |
+| Version | 1.0.0 |
+| DM Capable | true |
+
+
+#### Sub Commands
+
+##### `flush-state`
+Flush dgrs state.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| reconnect | `Boolean` | `false` | Disconnect and reconnect session after flush. |  || subkeys | `String` | `false` | The cache sub keys (comma seperated). |  |
+##### `kill`
+Kill the bot process.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| exitcode | `Integer` | `false` | The exit code. |  |
+##### `reconnect`
+Reconnects the Discord session.
+
+
 ---
 ## ETC
 
-### info
+### login
 
-Display some information about this bot.
+Receive a link via DM to log into the shinpuru web interface.
 
 | | |
 |--|--|
-| Domain Name | sp.etc.info |
+| Domain Name | sp.etc.Login |
 | Version | 1.0.0 |
 | DM Capable | true |
 
 
-### stats
+### bug
 
-Display some stats like uptime or guilds/user count.
+Get information how to submit a bug report or feature request.
 
 | | |
 |--|--|
-| Domain Name | sp.etc.stats |
+| Domain Name | sp.etc.bug |
 | Version | 1.0.0 |
-| DM Capable | true |
+| DM Capable | false |
 
 
 ### id
@@ -545,24 +592,13 @@ Get the discord ID(s) by resolvable.
 
 | Name | Type | Required | Description | Choises |
 |------|------|----------|-------------|---------|
-| resolvable | `String` | `true` | The name of a discord object. |  |### bug
+| resolvable | `String` | `true` | The name of a discord object. |  |### stats
 
-Get information how to submit a bug report or feature request.
-
-| | |
-|--|--|
-| Domain Name | sp.etc.bug |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-### login
-
-Receive a link via DM to log into the shinpuru web interface.
+Display some stats like uptime or guilds/user count.
 
 | | |
 |--|--|
-| Domain Name | sp.etc.Login |
+| Domain Name | sp.etc.stats |
 | Version | 1.0.0 |
 | DM Capable | true |
 
@@ -593,45 +629,28 @@ Show the shinpuru help center.
 | DM Capable | true |
 
 
+### info
 
----
-## 
-
-### maintenance
-
-Maintenance utilities.
+Display some information about this bot.
 
 | | |
 |--|--|
-| Domain Name | sp.maintenance |
+| Domain Name | sp.etc.info |
 | Version | 1.0.0 |
 | DM Capable | true |
 
 
-#### Sub Commands
 
-##### `flush-state`
-Flush dgrs state.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| reconnect | `Boolean` | `false` | Disconnect and reconnect session after flush. |  || subkeys | `String` | `false` | The cache sub keys (comma seperated). |  |
-##### `kill`
-Kill the bot process.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| exitcode | `Integer` | `false` | The exit code. |  |
-##### `reconnect`
-Reconnects the Discord session.
+---
+## GUILD MOD
 
-### presence
+### moveall
 
-Get information how to submit a bug report or feature request.
+Move all members of the current voice channel to another one.
 
 | | |
 |--|--|
-| Domain Name | sp.presence |
+| Domain Name | sp.guild.mod.mvall |
 | Version | 1.0.0 |
 | DM Capable | false |
 
@@ -640,10 +659,46 @@ Get information how to submit a bug report or feature request.
 
 | Name | Type | Required | Description | Choises |
 |------|------|----------|-------------|---------|
-| message | `String` | `false` | The presence message. |  || status | `String` | `false` | The presence status. | - `online` (`online`)</br>- `idle` (`idle`)</br>- `dnd` (`dnd`)</br>- `invisible` (`invisible`)</br> |
----
-## GUILD MOD
+| channel | `Channel` | `true` | Voice channel to move to. |  |### report
 
+Create, revoke or list user reports.
+
+| | |
+|--|--|
+| Domain Name | sp.guild.mod.report |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.guild.mod.report.list`** - List a users reports.
+- **`sp.guild.mod.report.warn`** - Warn a member.
+- **`sp.guild.mod.report.kick`** - Kick a member.
+- **`sp.guild.mod.report.ban`** - Ban a member.
+- **`sp.guild.mod.report.revoke`** - Revoke a report.
+
+
+#### Sub Commands
+
+##### `create`
+File a new report.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| type | `Integer` | `true` | The type of report. | - `warn` (`3`)</br>- `ad` (`4`)</br>- `kick` (`0`)</br>- `ban` (`1`)</br> || user | `User` | `true` | The user. |  || reason | `String` | `true` | A short and concise report reason. |  || imageurl | `String` | `false` | An image url embedded into the report. |  || expire | `String` | `false` | Expire report after given time. |  |
+##### `revoke`
+Revoke a report.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| id | `Integer` | `true` | ID of the report to be revoked. |  || reason | `String` | `true` | Reason of the revoke. |  |
+##### `list`
+List the reports of a user.
+**Arguments**
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| user | `User` | `true` | User to list reports of. |  |
 ### clear
 
 Clear messages in a channel.
@@ -712,82 +767,7 @@ Lock or unlock a channel so that no messages can be sent anymore.
 
 | Name | Type | Required | Description | Choises |
 |------|------|----------|-------------|---------|
-| channel | `Channel` | `false` | The channel to be locked or unlocked (selects current channel if not passed). |  |### inviteblock
-
-Enable, disable or show state of invite blocking.
-
-| | |
-|--|--|
-| Domain Name | sp.guild.mod.inviteblock |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.guild.mod.inviteblock.send`** `[EXPLICIT]` - Allows sending invites even if invite block is enabled
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| enable | `Boolean` | `false` | Set state to enabled or disabled. |  |### moveall
-
-Move all members of the current voice channel to another one.
-
-| | |
-|--|--|
-| Domain Name | sp.guild.mod.mvall |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Arguments
-
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| channel | `Channel` | `true` | Voice channel to move to. |  |### report
-
-Create, revoke or list user reports.
-
-| | |
-|--|--|
-| Domain Name | sp.guild.mod.report |
-| Version | 1.0.0 |
-| DM Capable | false |
-
-
-#### Sub Permission Rules
-
-- **`sp.guild.mod.report.list`** - List a users reports.
-- **`sp.guild.mod.report.warn`** - Warn a member.
-- **`sp.guild.mod.report.kick`** - Kick a member.
-- **`sp.guild.mod.report.ban`** - Ban a member.
-- **`sp.guild.mod.report.revoke`** - Revoke a report.
-
-
-#### Sub Commands
-
-##### `create`
-File a new report.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| type | `Integer` | `true` | The type of report. | - `warn` (`3`)</br>- `ad` (`4`)</br>- `kick` (`0`)</br>- `ban` (`1`)</br> || user | `User` | `true` | The user. |  || reason | `String` | `true` | A short and concise report reason. |  || imageurl | `String` | `false` | An image url embedded into the report. |  || expire | `String` | `false` | Expire report after given time. |  |
-##### `revoke`
-Revoke a report.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| id | `Integer` | `true` | ID of the report to be revoked. |  || reason | `String` | `true` | Reason of the revoke. |  |
-##### `list`
-List the reports of a user.
-**Arguments**
-| Name | Type | Required | Description | Choises |
-|------|------|----------|-------------|---------|
-| user | `User` | `true` | User to list reports of. |  |
-### ghostping
+| channel | `Channel` | `false` | The channel to be locked or unlocked (selects current channel if not passed). |  |### ghostping
 
 Setup the ghost ping system.
 
@@ -815,7 +795,27 @@ Disable ghostping messages.
 ##### `help`
 Display help about the message pattern which can be used.
 
+### inviteblock
 
+Enable, disable or show state of invite blocking.
+
+| | |
+|--|--|
+| Domain Name | sp.guild.mod.inviteblock |
+| Version | 1.0.0 |
+| DM Capable | false |
+
+
+#### Sub Permission Rules
+
+- **`sp.guild.mod.inviteblock.send`** `[EXPLICIT]` - Allows sending invites even if invite block is enabled
+
+
+#### Arguments
+
+| Name | Type | Required | Description | Choises |
+|------|------|----------|-------------|---------|
+| enable | `Boolean` | `false` | Set state to enabled or disabled. |  |
 ---
 ## GUILD ADMIN
 
