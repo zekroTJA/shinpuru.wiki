@@ -10,7 +10,7 @@ All requests to the API needs to be authenticated and authorized. To authenticat
 ![](https://i.imgur.com/RBrQwrH.png)
 ![](https://i.imgur.com/XPS0h7R.png)
 
-To authenticate your requests, you need to add an `Authentication` header to your request with the token as `Bearer` value.
+To authenticate your requests, you need to add an `Authorization` header to your request with the token as `Bearer` value.
 
 ```
 > GET /api/me HTTP/2.0
