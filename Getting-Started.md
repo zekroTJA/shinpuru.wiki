@@ -8,8 +8,7 @@ This step-by-step guide will lead you through the steps after inviting shinpuru 
 
 <br/>
 
-1. Set the permissions for your roles using the [**`perms`**](https://github.com/zekroTJA/shinpuru/wiki/Commands#perms)`command:  
-*example*: `sp!perms +sp.guild.mod.*` Moderators Admins`  
+1. Set the permissions for your roles using the [**`perms`**](https://github.com/zekroTJA/shinpuru/wiki/Commands#perms) command.
 [**Here**](https://github.com/zekroTJA/shinpuru/wiki/Permissions-Guide) you can read about how the permission system works and [**here**](https://github.com/zekroTJA/shinpuru/wiki/Commands) you can find a list of all commands with their permission domains.
 
 1. Set the servers autorole with the [**`autorole`**](https://github.com/zekroTJA/shinpuru/wiki/Commands#autorole) command. This role will be automatically assigned to every new member joined guild.  
